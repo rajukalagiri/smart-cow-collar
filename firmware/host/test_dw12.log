@@ -1,0 +1,2 @@
+dw12 delay_us total: 10 us
+RESULT: PASS — dw12 + i2c_bb

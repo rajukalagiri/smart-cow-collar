@@ -1,0 +1,2155 @@
+{
+  "tree_rotated_loco": {
+    "n": 22940,
+    "acc": 0.751,
+    "macro_f1": 0.703,
+    "per_class": {
+      "walking": {
+        "p": 0.728,
+        "r": 0.662,
+        "f1": 0.694,
+        "n": 4080
+      },
+      "eating": {
+        "p": 0.51,
+        "r": 0.714,
+        "f1": 0.595,
+        "n": 2100
+      },
+      "rumination": {
+        "p": 0.639,
+        "r": 0.762,
+        "f1": 0.695,
+        "n": 4420
+      },
+      "resting": {
+        "p": 0.877,
+        "r": 0.783,
+        "f1": 0.827,
+        "n": 12340
+      }
+    },
+    "worst5": {
+      "k": 6,
+      "n_eligible": 60,
+      "worst5_rum_r": 0.407,
+      "worst_mounts": [
+        [
+          "cow2",
+          4,
+          0.167,
+          102
+        ],
+        [
+          "cow4",
+          18,
+          0.419,
+          62
+        ],
+        [
+          "cow4",
+          15,
+          0.452,
+          62
+        ],
+        [
+          "cow4",
+          11,
+          0.468,
+          62
+        ],
+        [
+          "cow4",
+          13,
+          0.468,
+          62
+        ],
+        [
+          "cow4",
+          14,
+          0.468,
+          62
+        ]
+      ]
+    },
+    "per_mount": [
+      {
+        "cow": "cow1",
+        "mount": 0,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.765,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 1,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.77,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 2,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.77,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 3,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.76,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 4,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.793,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 5,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.788,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 6,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.77,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 7,
+        "n_rum": 7,
+        "rum_r": 0.286,
+        "acc": 0.779,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 8,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.733,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 9,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.774,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 10,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.783,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 11,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.77,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 12,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.793,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 13,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.765,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 14,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.783,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 15,
+        "n_rum": 7,
+        "rum_r": 0.286,
+        "acc": 0.751,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 16,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.783,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 17,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.793,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 18,
+        "n_rum": 7,
+        "rum_r": 0.143,
+        "acc": 0.724,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 19,
+        "n_rum": 7,
+        "rum_r": 0.429,
+        "acc": 0.742,
+        "n": 217
+      },
+      {
+        "cow": "cow2",
+        "mount": 0,
+        "n_rum": 102,
+        "rum_r": 0.922,
+        "acc": 0.84,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 1,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.84,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 2,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.813,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 3,
+        "n_rum": 102,
+        "rum_r": 0.902,
+        "acc": 0.813,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 4,
+        "n_rum": 102,
+        "rum_r": 0.167,
+        "acc": 0.524,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 5,
+        "n_rum": 102,
+        "rum_r": 0.902,
+        "acc": 0.786,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 6,
+        "n_rum": 102,
+        "rum_r": 0.873,
+        "acc": 0.807,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 7,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.792,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 8,
+        "n_rum": 102,
+        "rum_r": 0.892,
+        "acc": 0.804,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 9,
+        "n_rum": 102,
+        "rum_r": 0.902,
+        "acc": 0.816,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 10,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.837,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 11,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.801,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 12,
+        "n_rum": 102,
+        "rum_r": 0.853,
+        "acc": 0.81,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 13,
+        "n_rum": 102,
+        "rum_r": 0.853,
+        "acc": 0.807,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 14,
+        "n_rum": 102,
+        "rum_r": 0.922,
+        "acc": 0.822,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 15,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.795,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 16,
+        "n_rum": 102,
+        "rum_r": 0.922,
+        "acc": 0.84,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 17,
+        "n_rum": 102,
+        "rum_r": 0.922,
+        "acc": 0.819,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 18,
+        "n_rum": 102,
+        "rum_r": 0.794,
+        "acc": 0.777,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 19,
+        "n_rum": 102,
+        "rum_r": 0.922,
+        "acc": 0.816,
+        "n": 332
+      },
+      {
+        "cow": "cow3",
+        "mount": 0,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.757,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 1,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.728,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 2,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.694,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 3,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.728,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 4,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.798,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 5,
+        "n_rum": 50,
+        "rum_r": 0.98,
+        "acc": 0.786,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 6,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.751,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 7,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.699,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 8,
+        "n_rum": 50,
+        "rum_r": 0.98,
+        "acc": 0.769,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 9,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.786,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 10,
+        "n_rum": 50,
+        "rum_r": 0.94,
+        "acc": 0.688,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 11,
+        "n_rum": 50,
+        "rum_r": 0.98,
+        "acc": 0.786,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 12,
+        "n_rum": 50,
+        "rum_r": 0.92,
+        "acc": 0.775,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 13,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.665,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 14,
+        "n_rum": 50,
+        "rum_r": 0.96,
+        "acc": 0.746,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 15,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.798,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 16,
+        "n_rum": 50,
+        "rum_r": 0.88,
+        "acc": 0.694,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 17,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.792,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 18,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.786,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 19,
+        "n_rum": 50,
+        "rum_r": 0.96,
+        "acc": 0.711,
+        "n": 173
+      },
+      {
+        "cow": "cow4",
+        "mount": 0,
+        "n_rum": 62,
+        "rum_r": 0.516,
+        "acc": 0.643,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 1,
+        "n_rum": 62,
+        "rum_r": 0.484,
+        "acc": 0.576,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 2,
+        "n_rum": 62,
+        "rum_r": 0.516,
+        "acc": 0.638,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 3,
+        "n_rum": 62,
+        "rum_r": 0.516,
+        "acc": 0.614,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 4,
+        "n_rum": 62,
+        "rum_r": 0.565,
+        "acc": 0.581,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 5,
+        "n_rum": 62,
+        "rum_r": 0.5,
+        "acc": 0.548,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 6,
+        "n_rum": 62,
+        "rum_r": 0.5,
+        "acc": 0.562,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 7,
+        "n_rum": 62,
+        "rum_r": 0.548,
+        "acc": 0.595,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 8,
+        "n_rum": 62,
+        "rum_r": 0.516,
+        "acc": 0.533,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 9,
+        "n_rum": 62,
+        "rum_r": 0.484,
+        "acc": 0.571,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 10,
+        "n_rum": 62,
+        "rum_r": 0.484,
+        "acc": 0.7,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 11,
+        "n_rum": 62,
+        "rum_r": 0.468,
+        "acc": 0.562,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 12,
+        "n_rum": 62,
+        "rum_r": 0.484,
+        "acc": 0.51,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 13,
+        "n_rum": 62,
+        "rum_r": 0.468,
+        "acc": 0.614,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 14,
+        "n_rum": 62,
+        "rum_r": 0.468,
+        "acc": 0.5,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 15,
+        "n_rum": 62,
+        "rum_r": 0.452,
+        "acc": 0.762,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 16,
+        "n_rum": 62,
+        "rum_r": 0.516,
+        "acc": 0.567,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 17,
+        "n_rum": 62,
+        "rum_r": 0.532,
+        "acc": 0.576,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 18,
+        "n_rum": 62,
+        "rum_r": 0.419,
+        "acc": 0.776,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 19,
+        "n_rum": 62,
+        "rum_r": 0.468,
+        "acc": 0.576,
+        "n": 210
+      },
+      {
+        "cow": "cow5",
+        "mount": 0,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.838,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 1,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.812,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 2,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.838,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 3,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 4,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.875,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 5,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.9,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 6,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.812,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 7,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.825,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 8,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.713,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 9,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.775,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 10,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.787,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 11,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.825,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 12,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.825,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 13,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 14,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.725,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 15,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.713,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 16,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.812,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 17,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.887,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 18,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 19,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.787,
+        "n": 80
+      },
+      {
+        "cow": "cow6",
+        "mount": 0,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.822,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 1,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.681,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 2,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.77,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 3,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.881,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 4,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.859,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 5,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.778,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 6,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.859,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 7,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.704,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 8,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.719,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 9,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.859,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 10,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.704,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 11,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.83,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 12,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.926,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 13,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.837,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 14,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.919,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 15,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.807,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 16,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.941,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 17,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.874,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 18,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.815,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 19,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.644,
+        "n": 135
+      }
+    ]
+  },
+  "tree_unrotated": {
+    "n": 1147,
+    "acc": 0.76,
+    "macro_f1": 0.71,
+    "per_class": {
+      "walking": {
+        "p": 0.743,
+        "r": 0.637,
+        "f1": 0.686,
+        "n": 204
+      },
+      "eating": {
+        "p": 0.507,
+        "r": 0.733,
+        "f1": 0.599,
+        "n": 105
+      },
+      "rumination": {
+        "p": 0.658,
+        "r": 0.792,
+        "f1": 0.719,
+        "n": 221
+      },
+      "resting": {
+        "p": 0.884,
+        "r": 0.794,
+        "f1": 0.837,
+        "n": 617
+      }
+    }
+  },
+  "forest10_rotated_loco": {
+    "n": 22940,
+    "acc": 0.816,
+    "macro_f1": 0.781,
+    "per_class": {
+      "walking": {
+        "p": 0.762,
+        "r": 0.811,
+        "f1": 0.786,
+        "n": 4080
+      },
+      "eating": {
+        "p": 0.685,
+        "r": 0.704,
+        "f1": 0.694,
+        "n": 2100
+      },
+      "rumination": {
+        "p": 0.732,
+        "r": 0.838,
+        "f1": 0.781,
+        "n": 4420
+      },
+      "resting": {
+        "p": 0.899,
+        "r": 0.829,
+        "f1": 0.863,
+        "n": 12340
+      }
+    },
+    "worst5": {
+      "k": 6,
+      "n_eligible": 60,
+      "worst5_rum_r": 0.548,
+      "worst_mounts": [
+        [
+          "cow4",
+          14,
+          0.387,
+          62
+        ],
+        [
+          "cow4",
+          12,
+          0.484,
+          62
+        ],
+        [
+          "cow4",
+          18,
+          0.565,
+          62
+        ],
+        [
+          "cow4",
+          6,
+          0.613,
+          62
+        ],
+        [
+          "cow4",
+          8,
+          0.613,
+          62
+        ],
+        [
+          "cow4",
+          3,
+          0.629,
+          62
+        ]
+      ]
+    },
+    "per_mount": [
+      {
+        "cow": "cow1",
+        "mount": 0,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.829,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 1,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.82,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 2,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.816,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 3,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.788,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 4,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.825,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 5,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.82,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 6,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.797,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 7,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.793,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 8,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.793,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 9,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.825,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 10,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.829,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 11,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.857,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 12,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.811,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 13,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.816,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 14,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.839,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 15,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.77,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 16,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.811,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 17,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.829,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 18,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.705,
+        "n": 217
+      },
+      {
+        "cow": "cow1",
+        "mount": 19,
+        "n_rum": 7,
+        "rum_r": 0.0,
+        "acc": 0.765,
+        "n": 217
+      },
+      {
+        "cow": "cow2",
+        "mount": 0,
+        "n_rum": 102,
+        "rum_r": 0.941,
+        "acc": 0.84,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 1,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.852,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 2,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.837,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 3,
+        "n_rum": 102,
+        "rum_r": 0.912,
+        "acc": 0.807,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 4,
+        "n_rum": 102,
+        "rum_r": 0.892,
+        "acc": 0.834,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 5,
+        "n_rum": 102,
+        "rum_r": 0.941,
+        "acc": 0.831,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 6,
+        "n_rum": 102,
+        "rum_r": 0.892,
+        "acc": 0.81,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 7,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.837,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 8,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.813,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 9,
+        "n_rum": 102,
+        "rum_r": 0.931,
+        "acc": 0.813,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 10,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.858,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 11,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.834,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 12,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.861,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 13,
+        "n_rum": 102,
+        "rum_r": 0.941,
+        "acc": 0.861,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 14,
+        "n_rum": 102,
+        "rum_r": 0.941,
+        "acc": 0.834,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 15,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.816,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 16,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.858,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 17,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.831,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 18,
+        "n_rum": 102,
+        "rum_r": 0.931,
+        "acc": 0.858,
+        "n": 332
+      },
+      {
+        "cow": "cow2",
+        "mount": 19,
+        "n_rum": 102,
+        "rum_r": 0.951,
+        "acc": 0.831,
+        "n": 332
+      },
+      {
+        "cow": "cow3",
+        "mount": 0,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.734,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 1,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.751,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 2,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.734,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 3,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.74,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 4,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.746,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 5,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.792,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 6,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.763,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 7,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.717,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 8,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.734,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 9,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.786,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 10,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.705,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 11,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.751,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 12,
+        "n_rum": 50,
+        "rum_r": 0.96,
+        "acc": 0.838,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 13,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.728,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 14,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.728,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 15,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.815,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 16,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.757,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 17,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.763,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 18,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.763,
+        "n": 173
+      },
+      {
+        "cow": "cow3",
+        "mount": 19,
+        "n_rum": 50,
+        "rum_r": 1.0,
+        "acc": 0.751,
+        "n": 173
+      },
+      {
+        "cow": "cow4",
+        "mount": 0,
+        "n_rum": 62,
+        "rum_r": 0.694,
+        "acc": 0.848,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 1,
+        "n_rum": 62,
+        "rum_r": 0.694,
+        "acc": 0.833,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 2,
+        "n_rum": 62,
+        "rum_r": 0.694,
+        "acc": 0.843,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 3,
+        "n_rum": 62,
+        "rum_r": 0.629,
+        "acc": 0.833,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 4,
+        "n_rum": 62,
+        "rum_r": 0.71,
+        "acc": 0.843,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 5,
+        "n_rum": 62,
+        "rum_r": 0.71,
+        "acc": 0.838,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 6,
+        "n_rum": 62,
+        "rum_r": 0.613,
+        "acc": 0.633,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 7,
+        "n_rum": 62,
+        "rum_r": 0.71,
+        "acc": 0.824,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 8,
+        "n_rum": 62,
+        "rum_r": 0.613,
+        "acc": 0.767,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 9,
+        "n_rum": 62,
+        "rum_r": 0.645,
+        "acc": 0.814,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 10,
+        "n_rum": 62,
+        "rum_r": 0.629,
+        "acc": 0.824,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 11,
+        "n_rum": 62,
+        "rum_r": 0.661,
+        "acc": 0.838,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 12,
+        "n_rum": 62,
+        "rum_r": 0.484,
+        "acc": 0.514,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 13,
+        "n_rum": 62,
+        "rum_r": 0.645,
+        "acc": 0.833,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 14,
+        "n_rum": 62,
+        "rum_r": 0.387,
+        "acc": 0.529,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 15,
+        "n_rum": 62,
+        "rum_r": 0.645,
+        "acc": 0.848,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 16,
+        "n_rum": 62,
+        "rum_r": 0.677,
+        "acc": 0.829,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 17,
+        "n_rum": 62,
+        "rum_r": 0.629,
+        "acc": 0.829,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 18,
+        "n_rum": 62,
+        "rum_r": 0.565,
+        "acc": 0.814,
+        "n": 210
+      },
+      {
+        "cow": "cow4",
+        "mount": 19,
+        "n_rum": 62,
+        "rum_r": 0.694,
+        "acc": 0.848,
+        "n": 210
+      },
+      {
+        "cow": "cow5",
+        "mount": 0,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.838,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 1,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 2,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 3,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 4,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.863,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 5,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.875,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 6,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.838,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 7,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.85,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 8,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.75,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 9,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.762,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 10,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.775,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 11,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.85,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 12,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.812,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 13,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.787,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 14,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.725,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 15,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.713,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 16,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 17,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.838,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 18,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.8,
+        "n": 80
+      },
+      {
+        "cow": "cow5",
+        "mount": 19,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.787,
+        "n": 80
+      },
+      {
+        "cow": "cow6",
+        "mount": 0,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.926,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 1,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.889,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 2,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.889,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 3,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.941,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 4,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.919,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 5,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.904,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 6,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.911,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 7,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.867,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 8,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.896,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 9,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.919,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 10,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.874,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 11,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.933,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 12,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.941,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 13,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.933,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 14,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.956,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 15,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.926,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 16,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.941,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 17,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.911,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 18,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.919,
+        "n": 135
+      },
+      {
+        "cow": "cow6",
+        "mount": 19,
+        "n_rum": 0,
+        "rum_r": NaN,
+        "acc": 0.815,
+        "n": 135
+      }
+    ]
+  },
+  "forest10_unrotated": {
+    "n": 1147,
+    "acc": 0.827,
+    "macro_f1": 0.801,
+    "per_class": {
+      "walking": {
+        "p": 0.774,
+        "r": 0.838,
+        "f1": 0.805,
+        "n": 204
+      },
+      "eating": {
+        "p": 0.773,
+        "r": 0.714,
+        "f1": 0.743,
+        "n": 105
+      },
+      "rumination": {
+        "p": 0.726,
+        "r": 0.864,
+        "f1": 0.789,
+        "n": 221
+      },
+      "resting": {
+        "p": 0.905,
+        "r": 0.83,
+        "f1": 0.866,
+        "n": 617
+      }
+    }
+  },
+  "canon_mean_g": [
+    -0.0684,
+    0.7094,
+    0.4487
+  ],
+  "canon_ref_g": [
+    -0.0656,
+    0.7833,
+    0.4752
+  ],
+  "variant": "S",
+  "protocol": "loco",
+  "class_weight": "balanced",
+  "max_depth": 6,
+  "min_leaf": 20,
+  "n_augment": 16,
+  "aug_scale": 1.5,
+  "cold_anchor": "none",
+  "n_test_mounts": 20
+}

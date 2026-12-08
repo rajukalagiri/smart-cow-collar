@@ -1,0 +1,10 @@
+windows classified: 5562, scored (4-class kept): 1147
+minute summaries: 922, with class-seconds != 60: 0
+true\pred      walking    eatingrumination   resting   recall
+walking           183         3         6        12   0.897
+eating              5        99         0         1   0.943
+rumination          4         0       206        11   0.932
+resting            19         7        55       536   0.869
+accuracy 0.893  macro F1 0.891  rumination recall 0.932
+(test_features in-sample reference: acc 0.895, macro F1 0.877, rum R 0.891)
+RESULT: PASS — classifier matches test_features

@@ -1,0 +1,213 @@
+# v4.5 firmware — status (fix round v4.5-fw-2, 2026-12-04)
+
+## State
+
+- **Version:** `v4.5-fw-2` (second fix round of v4.5 — reviewer's
+  round-4 list, verified 2026-12-04; v4.5 is a complete copy of
+  v4.4, frozen at fw-4, the Drive version. R1 watchdog gated on
+  the accelerometer, R2 gateway-side first-minute discard rule,
+  R3 stale comment fixed, R4 guard window survives a mid-window
+  tick, R5a ID on air immediately, R5b reject string corrected,
+  R5c stamp kept as documented fallback; A2 cold-start rerun
+  BLOCKED, A1/A7/C8 not attempted — see the README FIX_LOG).
+- **Host tests:** all 15 PASS from a clean build (`cd host && make run
+  LOCO_PY=~/workspace/.loco-venv/bin/python`, exit 0, no warnings):
+  test_features, check_loco (unrotated), test_classifier, test_guard
+  (Cheapest + Safer, incl. guard window), test_payload (21-byte
+  advert, ID at adv[7..8]), test_dw12,
+  test_hal (incl. P31 high-Z + UART park-down),
+  test_flash_store (v4 + v3 migration + save_checked gates),
+  test_shift, test_start_delay, test_factory_cal (ID parse/range),
+  test_rotation,
+  test_app_main (Cheapest + Safer: N1 first-sample, N2 boot jump,
+  guard window, P34 latch, P31 high-Z, flash deferral/retry, ID
+  end to end — `ID 42` → `ID OK 42`, `ID 0` rejected, VER reports
+  `id=42`, advert carries the ID after one minute; v4.5-fw-1:
+  A3 delay sweep 0/50/104/106 ms, A4 retention mirror + 48 h low
+  then warm reset (no rollback, saved+10080), A5 UART park end to
+  end via CAL_END, A6 burst-abort retry, A8 adv-end notice;
+  v4.5-fw-2: R1 dead-accel boot (watchdog off until the tick
+  retry brings DW12 up), R2 first-advert placeholder contract,
+  R4 window survives a mid-window tick, R5a ID on air
+  immediately).
+  Rotated evaluation: test_features PASS on all 5 mounts
+  (data_rot0–4); pooled rotated LOCO PASS
+  (check_loco.py --ref 0.801,0.764,0.805).
+- **Target build:** NOT possible on this VM (no Keil, no ARM
+  toolchain). Syntax-check against stub SDK headers passes (now
+  covering the `fs.h`/`clock.h` additions).
+- **No binary, no board, no bench result.** Nothing ordered, paid,
+  uploaded, or published.
+
+## Measured (host)
+
+- In-sample C tree: acc 0.894, macro F1 0.892, rumination R 0.932
+  (sim features: 0.901 / 0.899 / 0.937).
+- Unrotated LOCO: C 0.803 / 0.788 / 0.792 vs sim same protocol
+  0.788 / 0.770 / 0.805.
+- Rotated LOCO (mounts 0–4): C 0.802 / 0.765 / 0.796 vs sim same
+  protocol 0.801 / 0.764 / 0.805.
+- Shipped-tree held-out (eval, orig+aug training): unrotated
+  0.817 / 0.776 / 0.851; rotated 0.808 / 0.764 / 0.830, worst 5%
+  0.642. **Review targets (≥0.85 rum R, ≥0.75 worst 5%) NOT met.**
+- Cold-start day-1, shipped tree (fw-3 `--cold-anchor`, 24 h tiled
+  EMA from the shipped default): G24_C seed rumination 0.479 /
+  worst 5% 0.002; old (0,0,1000) seed 0.336 / 0.002.
+- Grok protocol replicated on the 6 real cows (fw-3 `--protocol
+  grok`): shipped tree rumination 0.637 / worst 5% 0.0. Grok's
+  90.8% / 84.1% is on HIS simulated 1,000 virtual cows — a
+  different population; on real cows the targets are NOT met
+  under either protocol (see README FIX_LOG audit #5(c)).
+- Improvement attempts (fw-3, LOCO rotated): deeper trees, S2
+  chew-de-rotated, no class weights, deeper forest, wider
+  augmentation — none beats the shipped tree overall; the shipped
+  tree stays variant S, depth 6, leaf 20, balanced.
+- Tilt error 0.346° mean / 1.03° p95; gnorm error 0.002–0.004.
+- PCB Q3 (same fix round, v4.4-pcb): moved +0.3 mm east to
+  (29.0, 5.5); pad clearance 0.152 → 0.358 mm; DRC 0 violations,
+  ERC 0/0 (KiCad 9.0.9); Gerbers re-exported.
+
+## Open (bench / field — nothing here is a bench result)
+
+- T2: I2C effective rate on a scope (target ≥400 kHz); sleep /
+  advert current; advert interval.
+- T3: cold-cell brown-out. T4: magnet reset (INT1 blank deleted —
+  verify the reset path, not the blank). T5: INT2 wake + stall
+  drain on hardware.
+- T10: factory CAL procedure (UART0, 3.30 V bench supply).
+- T10b: factory `ID` command (fw-4) — set the collar ID over the
+  same UART0 path and confirm the advert carries it (see T9/T10).
+- T11: LED current between blinks (must be ~0; P18 HIGH when off).
+- T8/T9: BLE range + payload decode.
+- Keil build + .hex + map file (needs Keil on a Windows machine).
+- First-boot warm-up: tilt/de-rotation degraded for the first day
+  on a new collar (median + mean converge from G24_C, persisted
+  in flash). Day-1 rumination 0.479 / worst 5% 0.002 — do not
+  score the first day as steady state.
+- Field validation + per-herd re-fit of G24_C and tree thresholds.
+- Company ID 0xFFFF is test-only — a registered ID is needed
+  before field use.
+- Item 10 (24 h store-and-forward ring) DEFERRED — see README FIX_LOG.
+- NEW bench items (fw-3): P31 high-Z hardware check (scope that
+  P31 really floats after every VBAT reading); flash/GC worst-case
+  measurement (SNV+GC duration/current on a nearly-full SNV —
+  the audit's required measurement).
+- NEW bench items (fw-1): adv-end notice fires once per advert for
+  legacy advertising (T3 — the header alone does not prove it);
+  retention-RAM mirror survives a reset (T4 — the Keil scatter
+  file must mark the RETAIN_SEQ region UNINIT, see BUILD.md);
+  guard sub-sample dropped within 150 ms of the real advert end
+  (T3/T5).
+- NEW bench items (fw-2): dead-accelerometer boot (T5b — advert
+  stays present 60 s+ with no reset, sequence does not jump
+  +10080 repeatedly); first-minute-after-boot discard rule is a
+  Pi ingester rule (no bench procedure until the ingester
+  exists).
+- Battery spec (ER14505 vs 18650): Raju's decision awaited —
+  ER14505 is a documented design decision (see README FIX_LOG
+  audit #4), not a hidden defect. Do NOT order 200 units from
+  this release.
+- B7 PARTIAL is CLOSED in v4.5-fw-1 (A8): the controller adv-end
+  callback DOES exist (`LL_EXT_AdvEventNotice`, ll.h:2160-2178)
+  and is now wired up — the fw-3 line "no adv-end callback exists
+  in the SDK" was wrong (only the GAP-role table has none). The
+  median guard window stays the primary mechanism; bench T3 must
+  confirm the notice fires for legacy advertising.
+
+## Files changed this round (fw-2, v4.5)
+
+- Changed: `src/collar.h` (version v4.5-fw-2), `src/app_main.c`
+  (R1 watchdog gated on DW12 up + started in the tick retry;
+  R3 stale adv-end comment rewritten; R4 guard window early
+  return when active; R5a `s_last_minute` + advert rebuilt after
+  a successful ID save; R5c stamp-kept decision comment),
+  `host/test_app_main.c` (R1/R2/R4/R5a sections, both variants),
+  `README.md` (fw-2 FIX_LOG, `ID REJECT use ID 1..300`),
+  `STATUS` (this file), `docs/BENCH_TEST_PLAN.md` (T10b reject
+  strings + immediate advert, new T5b dead-accel boot),
+  `../../koratla-collar-gateway-plan/GATEWAY_PLAN.md` §4.2
+  first-minute-after-boot discard rule, R2).
+- The scatter-file check (RETAIN_SEQ UNINIT) was already in
+  `docs/BUILD.md` step 7 and `docs/BENCH_TEST_PLAN.md` T4 —
+  verified present, not duplicated.
+
+## Files changed this round (fw-1, v4.5)
+
+- New: `src/retain_seq.h/.c` (sequence retention mirror, A4),
+  `host/stubs/sdk/ll.h` (LL_EXT_AdvEventNotice stub, A8).
+- Changed: `src/collar.h` (version v4.5-fw-1), `src/collar_events.h`
+  (`COLLAR_EVT_ADV_END` 0x0200, A8), `src/hal_phy6252.h/.c`
+  (`hal_adv_end_notice_enable`, A8), `src/app_main.c` (explicit
+  static reset in `collar_Init`, A3; `retain_seq_boot`/`update`
+  at boot + minute, A4; adv-end notice enable + handler, A8),
+  `src/dw12.h:59` (SLEEP_DUR 42.24 s comment, B1),
+  `src/flash_store.c:265` ("+1440" → "+10080", Part C),
+  `host/stubs/app_stub.c/.h` (real `hal_uart_pins_park` in deinit
+  + UART-mux pin modelling in init + adv-end notice accessor, A5/A8),
+  `host/stubs/hal_stub.c/.h` (burst-only fault injection
+  `stub_dw12_fail_next_burst_read`, A6/N5),
+  `host/test_app_main.c` (A3/A4/A5/A6/A8 sections, both variants),
+  `host/test_dw12.c:50` (42.24 s comment, B1), `host/Makefile`
+  (v4.5 header, `retain_seq.c` in the test builds),
+  `docs/BUILD.md` (v4.5, expected results, scatter UNINIT step),
+  `docs/BENCH_TEST_PLAN.md` (v4.5, T3/T4/T5/T9 updates),
+  `docs/SDK_NOTES.md` (adv-end correction, SLEEP_DUR 42.24 s,
+  B8 temperature decision), `src/guard.h` (adv-end comment
+  correction), `README.md` (fw-1 FIX_LOG), `STATUS` (this file).
+- Spec/costs (outside firmware/): `../brief/MUSE_v4.4_change_list.md`
+  renamed to `MUSE_v4.5_change_list.md` and amended (B1–B8);
+  `../pcb/scripts/bom_priced.py` FX 92.3 → 93.0 and
+  `../pcb/mfg/BOM_priced.csv` regenerated (B7);
+  `../pcb/POWER_BUDGET.md` canonical assumption set (B6);
+  `../pcb/README.md` FX + totals + 42.24 s (B1/B7).
+
+## Files changed this round (fw-4)
+
+- Changed: `src/collar.h` (version v4.4-fw-4; stale
+  `PAYLOAD_ADV_DATA_LEN` 19 removed — payload.h is the single
+  owner), `src/payload.h/.c` (21-byte advert, collar ID at
+  adv[7..8], 3-argument `payload_build_adv`),
+  `src/flash_store.h/.c` (record v4, 44 bytes, v3 migration,
+  `collar_id` save trigger), `src/factory_cal.h/.c` (`ID <n>`
+  parse + range check), `src/app_main.c` (`ID` handler with
+  read-back confirm, `id=` in VER/?, advert passes the stored ID),
+  `host/test_payload.c` (21-byte advert, ID edges, 0xAA sentinel),
+  `host/test_flash_store.c` (v4 round-trip, reboot, v3 migration,
+  GC gate 75/76), `host/test_factory_cal.c` (ID parse/range),
+  `host/test_app_main.c` (ID end to end, both variants;
+  `adv_sequence()` reads adv[9..20]), `host/stubs/app_stub.c/.h`
+  (UART feed/capture for the factory commands),
+  `docs/BUILD.md` (expected results), `docs/BENCH_TEST_PLAN.md`
+  (T9 21-byte advert, T10b factory ID), `docs/FLASHING.md`
+  (21-byte advert), `README.md` (fw-4 FIX_LOG), `STATUS` (this
+  file).
+
+## Files changed this round (fw-3)
+
+- New: `src/collar_events.h`, `host/test_app_main.c`,
+  `host/stubs/app_stub.c/.h`, `host/stubs/sdk/fs.h`,
+  `host/stubs/sdk/clock.h` (extended), `host/stubs/sdk/adc.h`
+  (extended with `hal_adc_value_read`).
+- Rewritten/changed: `src/hal_gpio_fast.h/.c` (P31 + UART park),
+  `src/hal_phy6252.c/.h` (clock init, ADC value_read fix, FS
+  wrapper, UART park, P31 functions deleted),
+  `src/flash_store.c/.h` (G24_C defaults, `save_checked`),
+  `src/guard.c/.h` (guard window, SUP_OUT latch, re-check fix),
+  `src/features.c` (G24_C static inits),
+  `src/app_main.c` (guard window, P34 IRQ, N1 stamp gating,
+  N2 +10080, flash deferral/retry),
+  `src/collar.h` (version v4.4-fw-3),
+  `host/test_hal.c` (P31 + park sections),
+  `host/test_flash_store.c` (save_checked section),
+  `host/test_guard.c` (window section),
+  `host/eval_rotated.py` (`cold_start_expand`,
+  `--cold-anchor`, `--protocol grok`, `--worst-min-rum`,
+  `--max-depth`, `--min-leaf`, `--n-aug`, `--aug-scale`,
+  `--tag`),
+  `docs/BUILD.md` (Safer/LINK1 pairing, SNV + clock verified),
+  `docs/SDK_NOTES.md` (SNV 0x80 verified-safe, RCOSC, ADC
+  polling fix, fs.h API, guard window).
+- PCB (v4.4-pcb): Q3 moved +0.3 mm east; `design.py`,
+  `gen_pcb.py`, `FIT_REPORT.md`, `README.md`, `STATUS.md`
+  updated; Gerbers/drill/pos/BOM/schematic/ERC/DRC/STEP/GLB/JLC
+  files + zip re-exported with KiCad 9.0.9.

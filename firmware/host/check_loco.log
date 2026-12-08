@@ -1,0 +1,7 @@
+LOCO on C features: acc=0.803 macro_f1=0.788 rumination_R=0.792
+  eating      P=0.748 R=0.848 F1=0.795
+  rumination  P=0.639 R=0.792 F1=0.707
+  resting     P=0.913 R=0.786 F1=0.845
+  walking     P=0.771 R=0.843 F1=0.806
+sim held-out reference: acc=0.788 macro_f1=0.770 rumination_R=0.805
+RESULT: PASS

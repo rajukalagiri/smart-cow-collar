@@ -1,0 +1,50 @@
+windows streamed: 5562, kept (compared): 3426, scored (4-class): 1147
+
+Per-feature absolute error vs the sim (kept windows, first 6 per cow excluded):
+feature            mean_abs        p95        max  sim_scale
+mag_std              0.0001     0.0002     0.0087       0.05
+tilt_deg             0.3460     1.0276     1.3506      10.00
+chew_peaks_min       0.3593     6.0000    24.0000      30.00
+steps_min            0.1805     0.0000    12.0000      30.00
+rum_mag_frac         0.0058     0.0268     0.1967       0.15
+hi3_mag_frac         0.0064     0.0313     0.1859       0.10
+vedba                0.0004     0.0006     0.0058       0.10
+odba                 0.0002     0.0005     0.0054       0.30
+gnorm_x              0.0021     0.0065     0.0088       0.50
+gnorm_y              0.0028     0.0078     0.0119       0.50
+gnorm_z              0.0036     0.0093     0.0142       0.50
+
+First 6 windows per cow (filter settling, 36 windows):
+feature            mean_abs        max
+mag_std              0.0001     0.0002
+tilt_deg             0.0946     0.2253
+chew_peaks_min       0.5000    12.0000
+steps_min            0.6667     6.0000
+rum_mag_frac         0.0050     0.0400
+hi3_mag_frac         0.0061     0.0464
+vedba                0.0004     0.0008
+odba                 0.0002     0.0005
+gnorm_x              0.0011     0.0025
+gnorm_y              0.0005     0.0011
+gnorm_z              0.0007     0.0014
+
+C tree (C code, fixed-point features) — pooled tree, in-sample:
+true\pred      walking    eatingrumination   resting   recall
+walking           183         3         6        12   0.897
+eating              4       100         0         1   0.952
+rumination          4         0       206        11   0.932
+resting            20         7        54       536   0.869
+accuracy 0.894  macro F1 0.892  rumination recall 0.932
+
+Sim tree (C code, sim float features) — pooled tree, in-sample:
+true\pred      walking    eatingrumination   resting   recall
+walking           184         2         6        12   0.902
+eating              4       100         0         1   0.952
+rumination          4         0       207        10   0.937
+resting            20         7        48       542   0.878
+accuracy 0.901  macro F1 0.899  rumination recall 0.937
+
+C vs sim features (pooled tree, in-sample): acc 0.894 vs 0.901, macro F1 0.892 vs 0.899, rum R 0.932 vs 0.937
+RESULT: PASS — C-feature tree tracks the sim-feature tree within tolerance.
+Held-out check: run host/check_loco.py on c_features.csv
+  (LOCO on C features vs the orig-only sim LOCO 0.788 / 0.770 / 0.805).
