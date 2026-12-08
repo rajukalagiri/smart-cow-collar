@@ -1,0 +1,68 @@
+
+===== classifier ODR 12.5 Hz, window 10 s =====
+[gating] window-grid replay matches the feature frame per cow
+[fold cow1] n_test=217
+[fold cow2] n_test=332
+[fold cow3] n_test=173
+[fold cow4] n_test=210
+[fold cow5] n_test=80
+[fold cow6] n_test=135
+[wrote] /home/hatch/workspace/goals/koratla-100-cow-dairy-farm-planning/files/koratla-smart-cow-collar/v4.4-sim/outputs/metrics_v44_12.5hz_10s.json
+  adults_forest10: n=1147 acc=0.809 macroF1=0.773
+    walking: pos=204 P=0.822 R=0.745 F1=0.781
+    eating: pos=105 P=0.787 R=0.667 F1=0.722
+    rumination: pos=221 P=0.761 R=0.706 F1=0.732
+    resting: pos=617 P=0.823 R=0.891 F1=0.856
+  adults_forest10_gated: n=1147 acc=0.75 macroF1=0.697
+    walking: pos=204 P=0.822 R=0.745 F1=0.781
+    eating: pos=105 P=0.795 R=0.667 F1=0.725
+    rumination: pos=221 P=0.656 R=0.362 F1=0.466
+    resting: pos=617 P=0.742 R=0.904 F1=0.815
+  adults_forest300: n=1147 acc=0.84 macroF1=0.811
+    walking: pos=204 P=0.847 R=0.814 F1=0.83
+    eating: pos=105 P=0.886 R=0.667 F1=0.761
+    rumination: pos=221 P=0.799 R=0.756 F1=0.777
+    resting: pos=617 P=0.845 R=0.908 F1=0.875
+  adults_forest300_gated: n=1147 acc=0.769 macroF1=0.725
+    walking: pos=204 P=0.847 R=0.814 F1=0.83
+    eating: pos=105 P=0.886 R=0.667 F1=0.761
+    rumination: pos=221 P=0.677 R=0.38 F1=0.487
+    resting: pos=617 P=0.751 R=0.911 F1=0.823
+  adults_tree6: n=1147 acc=0.796 macroF1=0.772
+    walking: pos=204 P=0.819 R=0.73 F1=0.772
+    eating: pos=105 P=0.807 R=0.676 F1=0.736
+    rumination: pos=221 P=0.694 R=0.81 F1=0.747
+    resting: pos=617 P=0.83 R=0.833 F1=0.832
+  adults_tree6_gated: n=1147 acc=0.736 macroF1=0.701
+    walking: pos=204 P=0.828 R=0.73 F1=0.776
+    eating: pos=105 P=0.816 R=0.676 F1=0.74
+    rumination: pos=221 P=0.59 R=0.43 F1=0.497
+    resting: pos=617 P=0.736 R=0.857 F1=0.792
+
+===== wake state machine (SLEEP_DUR=1, 40.96 s) =====
+[wrote] /home/hatch/workspace/goals/koratla-100-cow-dairy-farm-planning/files/koratla-smart-cow-collar/v4.4-sim/outputs/wake_state_v44_12.5hz.json
+  wakes/hour=9.51 awake_duty=0.892 rumination windows majority-asleep=0.421 bouts majority-asleep=0.296
+
+===== classifier ODR 25.0 Hz, window 10 s =====
+[fold cow1] n_test=217
+[fold cow2] n_test=332
+[fold cow3] n_test=173
+[fold cow4] n_test=208
+[fold cow5] n_test=79
+[fold cow6] n_test=135
+[wrote] /home/hatch/workspace/goals/koratla-100-cow-dairy-farm-planning/files/koratla-smart-cow-collar/v4.4-sim/outputs/metrics_v44_25.0hz_10s.json
+  adults_forest10: n=1144 acc=0.835 macroF1=0.797
+    walking: pos=204 P=0.795 R=0.799 F1=0.797
+    eating: pos=104 P=0.829 R=0.654 F1=0.731
+    rumination: pos=219 P=0.771 R=0.785 F1=0.778
+    resting: pos=617 P=0.871 R=0.895 F1=0.882
+  adults_forest300: n=1144 acc=0.854 macroF1=0.825
+    walking: pos=204 P=0.859 R=0.809 F1=0.833
+    eating: pos=104 P=0.878 R=0.692 F1=0.774
+    rumination: pos=219 P=0.82 R=0.79 F1=0.805
+    resting: pos=617 P=0.86 R=0.919 F1=0.889
+  adults_tree6: n=1144 acc=0.823 macroF1=0.794
+    walking: pos=204 P=0.87 R=0.686 F1=0.767
+    eating: pos=104 P=0.817 R=0.731 F1=0.772
+    rumination: pos=219 P=0.783 R=0.758 F1=0.77
+    resting: pos=617 P=0.826 R=0.908 F1=0.865

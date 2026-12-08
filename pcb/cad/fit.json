@@ -1,0 +1,72 @@
+{
+ "module_tip_pod_y": 27.6,
+ "cavity_north_y": 28.5,
+ "overhang_clearance": 0.8999999999999986,
+ "board_clear_W_E": 1.5,
+ "board_clear_S": 1.5,
+ "board_clear_N": 6.5,
+ "cell_bay": [
+  54.0,
+  16.5
+ ],
+ "cell_end_clear": 1.75,
+ "cell_radial_clear": 1.0,
+ "lid_to_cell_top": 2.5,
+ "lid_to_board_top": 8.9,
+ "cell_to_J1_wire_mm": 44.6,
+ "outer": [
+  58.0,
+  68.0
+ ],
+ "base_h": 20.0,
+ "gasket_thick": 1.0,
+ "gasket_groove_depth": 0.8,
+ "led_win": [
+  15.5,
+  0.5
+ ],
+ "vent": [
+  0.0,
+  -6.5
+ ],
+ "lid_screws": [
+  [
+   24.0,
+   30.0
+  ],
+  [
+   -24.0,
+   30.0
+  ],
+  [
+   24.0,
+   -31.5
+  ],
+  [
+   -24.0,
+   -31.5
+  ]
+ ],
+ "pcb_holes_pod": [
+  [
+   -15.0,
+   19.0
+  ],
+  [
+   15.0,
+   19.0
+  ],
+  [
+   -15.0,
+   -5.0
+  ],
+  [
+   15.0,
+   -5.0
+  ]
+ ],
+ "j1_pod": [
+  -15.8,
+  12.7
+ ]
+}

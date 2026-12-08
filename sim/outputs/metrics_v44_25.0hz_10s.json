@@ -1,0 +1,571 @@
+{
+  "version": "v4.4",
+  "win_sec": 10,
+  "odr_hz": 25.0,
+  "method": "10 s majority windows, >=50% labelled, 4-class, LOCO adults / fixed 20/10 calves, unsupervised standing reference, DW12-emulated signal, 12.5 Hz = 3.125 Hz low-pass + decimate by 2. forest10 = RandomForest 10 trees, max_depth 6, min_samples_leaf 20 (Grok's claimed model).",
+  "counts": {
+    "primary_majority_scored": 1144,
+    "calf_majority_scored": 7210
+  },
+  "class_counts_primary": {
+    "walking": 204,
+    "eating": 104,
+    "rumination": 219,
+    "resting": 617
+  },
+  "adults_forest300": {
+    "n": 1144,
+    "accuracy": 0.854,
+    "macro_f1": 0.825,
+    "always_resting_accuracy": 0.539,
+    "per_class": {
+      "walking": {
+        "n_positive": 204,
+        "tp": 165,
+        "fp": 27,
+        "fn": 39,
+        "tn": 913,
+        "precision": 0.859,
+        "recall": 0.809,
+        "f1": 0.833
+      },
+      "eating": {
+        "n_positive": 104,
+        "tp": 72,
+        "fp": 10,
+        "fn": 32,
+        "tn": 1030,
+        "precision": 0.878,
+        "recall": 0.692,
+        "f1": 0.774
+      },
+      "rumination": {
+        "n_positive": 219,
+        "tp": 173,
+        "fp": 38,
+        "fn": 46,
+        "tn": 887,
+        "precision": 0.82,
+        "recall": 0.79,
+        "f1": 0.805
+      },
+      "resting": {
+        "n_positive": 617,
+        "tp": 567,
+        "fp": 92,
+        "fn": 50,
+        "tn": 435,
+        "precision": 0.86,
+        "recall": 0.919,
+        "f1": 0.889
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 165,
+        "eating": 7,
+        "rumination": 7,
+        "resting": 25
+      },
+      "eating": {
+        "walking": 9,
+        "eating": 72,
+        "rumination": 0,
+        "resting": 23
+      },
+      "rumination": {
+        "walking": 2,
+        "eating": 0,
+        "rumination": 173,
+        "resting": 44
+      },
+      "resting": {
+        "walking": 16,
+        "eating": 3,
+        "rumination": 31,
+        "resting": 567
+      }
+    },
+    "per_fold_f1": {
+      "cow1": {
+        "walking": 0.875,
+        "eating": 0.596,
+        "rumination": 0.0,
+        "resting": 0.907
+      },
+      "cow2": {
+        "walking": 0.657,
+        "eating": 0.857,
+        "rumination": 0.884,
+        "resting": 0.886
+      },
+      "cow3": {
+        "walking": 0.731,
+        "eating": 0.0,
+        "rumination": 0.775,
+        "resting": 0.817
+      },
+      "cow4": {
+        "walking": 0.935,
+        "eating": 0.818,
+        "rumination": 0.737,
+        "resting": 0.825
+      },
+      "cow5": {
+        "walking": 0.878,
+        "eating": 0.769,
+        "rumination": 0.0,
+        "resting": 0.923
+      },
+      "cow6": {
+        "walking": 0.816,
+        "eating": 0.915,
+        "rumination": 0.0,
+        "resting": 0.975
+      }
+    }
+  },
+  "adults_tree6": {
+    "n": 1144,
+    "accuracy": 0.823,
+    "macro_f1": 0.794,
+    "always_resting_accuracy": 0.539,
+    "per_class": {
+      "walking": {
+        "n_positive": 204,
+        "tp": 140,
+        "fp": 21,
+        "fn": 64,
+        "tn": 919,
+        "precision": 0.87,
+        "recall": 0.686,
+        "f1": 0.767
+      },
+      "eating": {
+        "n_positive": 104,
+        "tp": 76,
+        "fp": 17,
+        "fn": 28,
+        "tn": 1023,
+        "precision": 0.817,
+        "recall": 0.731,
+        "f1": 0.772
+      },
+      "rumination": {
+        "n_positive": 219,
+        "tp": 166,
+        "fp": 46,
+        "fn": 53,
+        "tn": 879,
+        "precision": 0.783,
+        "recall": 0.758,
+        "f1": 0.77
+      },
+      "resting": {
+        "n_positive": 617,
+        "tp": 560,
+        "fp": 118,
+        "fn": 57,
+        "tn": 409,
+        "precision": 0.826,
+        "recall": 0.908,
+        "f1": 0.865
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 140,
+        "eating": 10,
+        "rumination": 9,
+        "resting": 45
+      },
+      "eating": {
+        "walking": 6,
+        "eating": 76,
+        "rumination": 0,
+        "resting": 22
+      },
+      "rumination": {
+        "walking": 1,
+        "eating": 1,
+        "rumination": 166,
+        "resting": 51
+      },
+      "resting": {
+        "walking": 14,
+        "eating": 6,
+        "rumination": 37,
+        "resting": 560
+      }
+    },
+    "per_fold_f1": {
+      "cow1": {
+        "walking": 0.773,
+        "eating": 0.586,
+        "rumination": 0.0,
+        "resting": 0.903
+      },
+      "cow2": {
+        "walking": 0.677,
+        "eating": 0.818,
+        "rumination": 0.859,
+        "resting": 0.885
+      },
+      "cow3": {
+        "walking": 0.565,
+        "eating": 0.0,
+        "rumination": 0.754,
+        "resting": 0.783
+      },
+      "cow4": {
+        "walking": 0.823,
+        "eating": 0.846,
+        "rumination": 0.76,
+        "resting": 0.759
+      },
+      "cow5": {
+        "walking": 0.837,
+        "eating": 0.72,
+        "rumination": 0.0,
+        "resting": 0.833
+      },
+      "cow6": {
+        "walking": 0.87,
+        "eating": 0.938,
+        "rumination": 0.0,
+        "resting": 0.963
+      }
+    }
+  },
+  "adults_forest10": {
+    "n": 1144,
+    "accuracy": 0.835,
+    "macro_f1": 0.797,
+    "always_resting_accuracy": 0.539,
+    "per_class": {
+      "walking": {
+        "n_positive": 204,
+        "tp": 163,
+        "fp": 42,
+        "fn": 41,
+        "tn": 898,
+        "precision": 0.795,
+        "recall": 0.799,
+        "f1": 0.797
+      },
+      "eating": {
+        "n_positive": 104,
+        "tp": 68,
+        "fp": 14,
+        "fn": 36,
+        "tn": 1026,
+        "precision": 0.829,
+        "recall": 0.654,
+        "f1": 0.731
+      },
+      "rumination": {
+        "n_positive": 219,
+        "tp": 172,
+        "fp": 51,
+        "fn": 47,
+        "tn": 874,
+        "precision": 0.771,
+        "recall": 0.785,
+        "f1": 0.778
+      },
+      "resting": {
+        "n_positive": 617,
+        "tp": 552,
+        "fp": 82,
+        "fn": 65,
+        "tn": 445,
+        "precision": 0.871,
+        "recall": 0.895,
+        "f1": 0.882
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 163,
+        "eating": 9,
+        "rumination": 11,
+        "resting": 21
+      },
+      "eating": {
+        "walking": 14,
+        "eating": 68,
+        "rumination": 0,
+        "resting": 22
+      },
+      "rumination": {
+        "walking": 7,
+        "eating": 1,
+        "rumination": 172,
+        "resting": 39
+      },
+      "resting": {
+        "walking": 21,
+        "eating": 4,
+        "rumination": 40,
+        "resting": 552
+      }
+    },
+    "per_fold_f1": {
+      "cow1": {
+        "walking": 0.769,
+        "eating": 0.536,
+        "rumination": 0.0,
+        "resting": 0.909
+      },
+      "cow2": {
+        "walking": 0.618,
+        "eating": 0.857,
+        "rumination": 0.872,
+        "resting": 0.884
+      },
+      "cow3": {
+        "walking": 0.778,
+        "eating": 0.0,
+        "rumination": 0.704,
+        "resting": 0.77
+      },
+      "cow4": {
+        "walking": 0.881,
+        "eating": 0.783,
+        "rumination": 0.755,
+        "resting": 0.829
+      },
+      "cow5": {
+        "walking": 0.857,
+        "eating": 0.692,
+        "rumination": 0.0,
+        "resting": 0.889
+      },
+      "cow6": {
+        "walking": 0.8,
+        "eating": 0.897,
+        "rumination": 0.0,
+        "resting": 0.975
+      }
+    }
+  },
+  "calves_forest300": {
+    "n": 2327,
+    "accuracy": 0.834,
+    "macro_f1": 0.475,
+    "per_class": {
+      "walking": {
+        "n_positive": 58,
+        "tp": 11,
+        "fp": 12,
+        "fn": 47,
+        "tn": 2257,
+        "precision": 0.478,
+        "recall": 0.19,
+        "f1": 0.272
+      },
+      "eating": {
+        "n_positive": 596,
+        "tp": 427,
+        "fp": 147,
+        "fn": 169,
+        "tn": 1584,
+        "precision": 0.744,
+        "recall": 0.716,
+        "f1": 0.73
+      },
+      "rumination": {
+        "n_positive": 61,
+        "tp": 0,
+        "fp": 0,
+        "fn": 61,
+        "tn": 2266,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "resting": {
+        "n_positive": 1612,
+        "tp": 1503,
+        "fp": 227,
+        "fn": 109,
+        "tn": 488,
+        "precision": 0.869,
+        "recall": 0.932,
+        "f1": 0.899
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 11,
+        "eating": 44,
+        "rumination": 0,
+        "resting": 3
+      },
+      "eating": {
+        "walking": 5,
+        "eating": 427,
+        "rumination": 0,
+        "resting": 164
+      },
+      "rumination": {
+        "walking": 0,
+        "eating": 1,
+        "rumination": 0,
+        "resting": 60
+      },
+      "resting": {
+        "walking": 7,
+        "eating": 102,
+        "rumination": 0,
+        "resting": 1503
+      }
+    }
+  },
+  "calves_tree6": {
+    "n": 2327,
+    "accuracy": 0.828,
+    "macro_f1": 0.413,
+    "per_class": {
+      "walking": {
+        "n_positive": 58,
+        "tp": 1,
+        "fp": 6,
+        "fn": 57,
+        "tn": 2263,
+        "precision": 0.143,
+        "recall": 0.017,
+        "f1": 0.031
+      },
+      "eating": {
+        "n_positive": 596,
+        "tp": 438,
+        "fp": 178,
+        "fn": 158,
+        "tn": 1553,
+        "precision": 0.711,
+        "recall": 0.735,
+        "f1": 0.723
+      },
+      "rumination": {
+        "n_positive": 61,
+        "tp": 0,
+        "fp": 0,
+        "fn": 61,
+        "tn": 2266,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "resting": {
+        "n_positive": 1612,
+        "tp": 1487,
+        "fp": 217,
+        "fn": 125,
+        "tn": 498,
+        "precision": 0.873,
+        "recall": 0.922,
+        "f1": 0.897
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 1,
+        "eating": 49,
+        "rumination": 0,
+        "resting": 8
+      },
+      "eating": {
+        "walking": 5,
+        "eating": 438,
+        "rumination": 0,
+        "resting": 153
+      },
+      "rumination": {
+        "walking": 0,
+        "eating": 5,
+        "rumination": 0,
+        "resting": 56
+      },
+      "resting": {
+        "walking": 1,
+        "eating": 124,
+        "rumination": 0,
+        "resting": 1487
+      }
+    }
+  },
+  "calves_forest10": {
+    "n": 2327,
+    "accuracy": 0.844,
+    "macro_f1": 0.438,
+    "per_class": {
+      "walking": {
+        "n_positive": 58,
+        "tp": 3,
+        "fp": 10,
+        "fn": 55,
+        "tn": 2259,
+        "precision": 0.231,
+        "recall": 0.052,
+        "f1": 0.085
+      },
+      "eating": {
+        "n_positive": 596,
+        "tp": 472,
+        "fp": 172,
+        "fn": 124,
+        "tn": 1559,
+        "precision": 0.733,
+        "recall": 0.792,
+        "f1": 0.761
+      },
+      "rumination": {
+        "n_positive": 61,
+        "tp": 0,
+        "fp": 0,
+        "fn": 61,
+        "tn": 2266,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "resting": {
+        "n_positive": 1612,
+        "tp": 1489,
+        "fp": 181,
+        "fn": 123,
+        "tn": 534,
+        "precision": 0.892,
+        "recall": 0.924,
+        "f1": 0.907
+      }
+    },
+    "confusion": {
+      "walking": {
+        "walking": 3,
+        "eating": 51,
+        "rumination": 0,
+        "resting": 4
+      },
+      "eating": {
+        "walking": 2,
+        "eating": 472,
+        "rumination": 0,
+        "resting": 122
+      },
+      "rumination": {
+        "walking": 0,
+        "eating": 6,
+        "rumination": 0,
+        "resting": 55
+      },
+      "resting": {
+        "walking": 8,
+        "eating": 115,
+        "rumination": 0,
+        "resting": 1489
+      }
+    }
+  }
+}

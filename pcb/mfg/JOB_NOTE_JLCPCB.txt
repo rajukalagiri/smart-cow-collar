@@ -1,0 +1,18 @@
+Smart Cow Collar v4.4 - JLCPCB job note (paste into the order notes)
+-------------------------------------------------------------------
+PCB FINISH: ENIG (1 U") - NOT HASL. The 2x2 mm LGA-12 (U2 LIS2DW12) and
+the PB-03F castellations need a flat finish.
+Board: 36 x 30 mm, 2-layer, 1.0 mm FR-4, green solder mask, white silk.
+Assembly: JLCPCB Standard PCBA, TOP side only, lead-free.
+BOM/CPL: BOM_JLCPCB.csv + CPL_JLCPCB.csv in this pack = CHEAPEST variant
+(C8, Q3, R15 fitted; U6/Q1/R1/C6/R8 DNP; LINK1 hand-fit, NOT in the JLC BOM).
+For the SAFER variant, populate the DNP footprints U6 (TPS3839), Q1 (AO3401A),
+R1 (100k), C6, R8 and leave LINK1 DNP (never fit both LINK1 and Q1).
+Check in the JLC preview before ordering: U2 (LGA-12) pin-1 rotation, Q2/Q3
+(SOT-23) orientation, D1 cathode = pad 1, PB-03F antenna end up, overhanging
+the board edge by 5 mm. U1/U2 footprints are UNVERIFIED vs physical parts -
+print the 1:1 footprint check (T1) before ordering 100/200.
+Stock note: TPS3839 (C96333, Safer only) was 370 units on LCSC 30 Nov 2026 -
+re-check JLCPCB assembly stock at order time before committing to 200x Safer.
+LIS2DW12 (C189624): MSL 3, X-ray inspection required.
+Nothing in this pack has been ordered or paid. Do NOT order without Raju's OK.

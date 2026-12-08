@@ -1,0 +1,29 @@
+Designator,Qty,Value,Footprint,LCSC,MPN / note,Fitted by
+C1,1,47uF,C_0805_2012Metric,C16780,0805 47uF 6.3V X5R,JLCPCB SMT
+C8,1,47uF,C_0805_2012Metric,C16780,"0805 47uF 6.3V X5R (second VDD bulk cap, v4.4 NEW; same part as C1, Samsung CL21A476MQYNNNE; total VDD bulk 104 uF nominal)",JLCPCB SMT
+C2,1,10uF,C_0603_1608Metric,C19702,0603 10uF 10V X5R,JLCPCB SMT
+C3,1,100nF,C_0402_1005Metric,C1525,"Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic on JLCPCB 30 Nov 2026)",JLCPCB SMT
+C4,1,100nF,C_0402_1005Metric,C1525,"Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic 30 Nov 2026)",JLCPCB SMT
+C5,1,100nF,C_0402_1005Metric,C1525,"Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic 30 Nov 2026)",JLCPCB SMT
+C6,1,100nF,C_0402_1005Metric,C1525,"Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (TAMPER filter, DNP)",DNP (Safer variant)
+C7,1,10nF,C_0402_1005Metric,C15195,"Samsung CL05B103KB5NNNC 0402 10nF +-10% 50V X7R (v4.3 NEW, S1 sim fix: VBAT_ADC filter to GND; VERIFIED Basic on JLCPCB 30 Nov 2026 - NOT the brief C1524, Extended)",JLCPCB SMT
+D1,1,RED,LED_0603_1608Metric,C2286,0603 red LED,JLCPCB SMT
+J1,1,ER14505,SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,,Wire pads for ER14505 wired cell (FITTED in v2),hand-fit / consigned
+J2,1,TAMPER LOOP,SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,,Strap tamper wire pads,"DNP (option, not fitted)"
+LINK1,1,0R,R_0402_1005Metric,,"Yageo RC0402JR-070RL 0R jumper 0402 1/16W (copper link VBAT_SW->VDD, Cheapest only; DNP in Safer where Q1 is fitted. MPN verified via distributor listings 30 Nov 2026; LCSC C-number NOT found in jlcsearch index or web search - hand-fit any 0R 0402 or a wire link, re-check LCSC at order time. v4.4: the brief's preferred copper trace bridge was NOT used - a copper bridge is permanent and cannot be DNP in Safer, so it would bypass Q1's reverse-polarity protection on the same PCB)",hand-fit (no LCSC #)
+Q1,1,AO3401A,SOT-23,C15127,"AOS AO3401A (reverse-polarity P-FET, SAFER variant only - DNP in Cheapest; LINK1 fitted instead)",DNP (Safer variant)
+Q2,1,AO3401A,SOT-23,C15127,"AOS AO3401A (power-cycle P-FET, 2nd)",JLCPCB SMT
+Q3,1,2N7002,SOT-23,C8545,"JSCJ 2N7002 N-MOSFET SOT-23 60V (magnet-reset bleed FET, v4.4 NEW: gate->/Q2_G, source->GND, drain->/VDD_BLEED; with reed open Q3 is OFF, 0 uA; with reed closed Q3 discharges VDD through R15, sim ~46 ms to below UVLO. LCSC C8545 VERIFIED Basic on JLCPCB 30 Nov 2026; pinout 1=G 2=S 3=D per Vishay/ON Semi/NXP/Diodes Inc datasheets - JSCJ PDF itself not text-fetched)",JLCPCB SMT
+R1,1,100k,R_0402_1005Metric,C25741,0402 100k 1% (SAFER variant only - DNP in Cheapest),DNP (Safer variant)
+R2,1,10k,R_0402_1005Metric,C25744,0402 10k 1%,JLCPCB SMT
+R3,1,10k,R_0402_1005Metric,C25744,0402 10k 1%,JLCPCB SMT
+R4,1,1k,R_0402_1005Metric,C11702,0402 1k 1%,JLCPCB SMT
+R15,1,1k,R_0402_1005Metric,C11702,"0402 1k 1% (bleed resistor /VDD -> /VDD_BLEED, v4.4 NEW; same part as R4)",JLCPCB SMT
+R8,1,1M,R_0402_1005Metric,C26083,"0402 1M 1% (TAMPER pull-up, DNP)",DNP (Safer variant)
+R9,1,1M,R_0402_1005Metric,C26083,"0402 1M 1% (Q2 gate pull-down; v4.3 changed 10M 0603 -> 1M 0402, same part as R13/R14. Draws 3.6 uA only while the magnet is held on the reed)",JLCPCB SMT
+R13,1,1M,R_0402_1005Metric,C26083,0402 1M 1% (VBAT divider top from VDD - v4.1 moved off VBAT_RAW to kill the reed-off back-power path into P23; same part as R8),JLCPCB SMT
+R14,1,1M,R_0402_1005Metric,C26083,"0402 1M 1% (VBAT divider bottom to VBAT_EN/P31 - drive P31 LOW to sample VBAT, high-Z idle; same part as R8/R13)",JLCPCB SMT
+SW1,1,REED,Reed_59170,C315909,"Littelfuse 59170-1-S-00-D reed switch, NO, 10-15 AT (gull-wing SMD)",JLCPCB SMT
+U1,1,PB-03F,PB-03F,C2980027,"Ai-Thinker PB-03F (Phyplus PHY6252, BLE Coded PHY)",JLCPCB SMT
+U2,1,LIS2DW12TR,LGA-12_2x2mm_P0.5mm,C189624,ST LIS2DW12TR,JLCPCB SMT
+U6,1,TPS3839K33,SOT-23,C96333,"TI TPS3839K33DBZR supervisor, SOT-23-3, VIT- 2.93 V nom (2.857-2.974 V); RESET active-LOW push-pull -> P34 (SAFER variant only - DNP in Cheapest)",DNP (Safer variant)

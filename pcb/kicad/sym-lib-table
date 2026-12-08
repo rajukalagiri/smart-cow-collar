@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "cow_collar_v4")(type "KiCad")(uri "${KIPRJMOD}/cow_collar_v4.kicad_sym")(options "")(descr "Cow collar v2 custom"))
+)

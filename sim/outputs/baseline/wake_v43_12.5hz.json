@@ -1,0 +1,189 @@
+{
+  "version": "v4.3-wake",
+  "odr_hz": 12.5,
+  "threshold_register": "WK_THS=2 (1 LSB = FS/64 = 31.25 mg)",
+  "method": "dynamic accel = sample minus trailing 1 s mean (causal HP approximation of the DW12 activity path, datasheet section 3.2.4). Primary rule is PER-AXIS (any axis >= 62.5 mg), per the datasheet; vector magnitude is a conservative sensitivity. Stationary = 10 s majority RES/REL windows.",
+  "per_axis_DUR1_primary": {
+    "model": "per_axis_DUR1_primary",
+    "threshold_g": 0.0625,
+    "stationary_windows": 611,
+    "stationary_windows_with_wake": 281,
+    "false_wake_window_rate": 0.4599,
+    "stationary_seconds": 6110.0,
+    "wake_seconds_in_stationary": 423.2,
+    "false_wake_rate_per_stationary_hour": 165.56,
+    "wake_rate_by_majority_label": {
+      "FES": {
+        "windows": 33,
+        "with_wake": 26,
+        "rate": 0.788
+      },
+      "GRZ": {
+        "windows": 76,
+        "with_wake": 76,
+        "rate": 1.0
+      },
+      "MOV": {
+        "windows": 200,
+        "with_wake": 200,
+        "rate": 1.0
+      },
+      "REL": {
+        "windows": 3,
+        "with_wake": 2,
+        "rate": 0.667
+      },
+      "RES": {
+        "windows": 608,
+        "with_wake": 279,
+        "rate": 0.459
+      },
+      "RUS": {
+        "windows": 213,
+        "with_wake": 46,
+        "rate": 0.216
+      },
+      "other": {
+        "windows": 2293,
+        "with_wake": 1925,
+        "rate": 0.84
+      }
+    },
+    "mov_bouts": 195,
+    "mov_bouts_with_wake": 195,
+    "mov_bouts_no_wake": 0,
+    "mov_latency_s": {
+      "median": 0.0,
+      "p90": 0.24,
+      "max": 2.48
+    },
+    "eat_bouts": 50,
+    "eat_bouts_with_wake": 50,
+    "eat_latency_s": {
+      "median": 0.0,
+      "p90": 0.4
+    }
+  },
+  "per_axis_DUR3": {
+    "model": "per_axis_DUR3",
+    "threshold_g": 0.0625,
+    "stationary_windows": 611,
+    "stationary_windows_with_wake": 211,
+    "false_wake_window_rate": 0.3453,
+    "stationary_seconds": 6110.0,
+    "wake_seconds_in_stationary": 232.6,
+    "false_wake_rate_per_stationary_hour": 124.32,
+    "wake_rate_by_majority_label": {
+      "FES": {
+        "windows": 33,
+        "with_wake": 20,
+        "rate": 0.606
+      },
+      "GRZ": {
+        "windows": 76,
+        "with_wake": 76,
+        "rate": 1.0
+      },
+      "MOV": {
+        "windows": 200,
+        "with_wake": 199,
+        "rate": 0.995
+      },
+      "REL": {
+        "windows": 3,
+        "with_wake": 0,
+        "rate": 0.0
+      },
+      "RES": {
+        "windows": 608,
+        "with_wake": 211,
+        "rate": 0.347
+      },
+      "RUS": {
+        "windows": 213,
+        "with_wake": 27,
+        "rate": 0.127
+      },
+      "other": {
+        "windows": 2293,
+        "with_wake": 1753,
+        "rate": 0.765
+      }
+    },
+    "mov_bouts": 195,
+    "mov_bouts_with_wake": 192,
+    "mov_bouts_no_wake": 3,
+    "mov_latency_s": {
+      "median": 0.0,
+      "p90": 0.88,
+      "max": 3.68
+    },
+    "eat_bouts": 50,
+    "eat_bouts_with_wake": 49,
+    "eat_latency_s": {
+      "median": 0.0,
+      "p90": 0.91
+    }
+  },
+  "vector_magnitude_DUR1_conservative": {
+    "model": "vector_magnitude_DUR1_conservative",
+    "threshold_g": 0.0625,
+    "stationary_windows": 611,
+    "stationary_windows_with_wake": 316,
+    "false_wake_window_rate": 0.5172,
+    "stationary_seconds": 6110.0,
+    "wake_seconds_in_stationary": 549.5,
+    "false_wake_rate_per_stationary_hour": 186.19,
+    "wake_rate_by_majority_label": {
+      "FES": {
+        "windows": 33,
+        "with_wake": 26,
+        "rate": 0.788
+      },
+      "GRZ": {
+        "windows": 76,
+        "with_wake": 76,
+        "rate": 1.0
+      },
+      "MOV": {
+        "windows": 200,
+        "with_wake": 200,
+        "rate": 1.0
+      },
+      "REL": {
+        "windows": 3,
+        "with_wake": 2,
+        "rate": 0.667
+      },
+      "RES": {
+        "windows": 608,
+        "with_wake": 314,
+        "rate": 0.516
+      },
+      "RUS": {
+        "windows": 213,
+        "with_wake": 56,
+        "rate": 0.263
+      },
+      "other": {
+        "windows": 2293,
+        "with_wake": 1985,
+        "rate": 0.866
+      }
+    },
+    "mov_bouts": 195,
+    "mov_bouts_with_wake": 195,
+    "mov_bouts_no_wake": 0,
+    "mov_latency_s": {
+      "median": 0.0,
+      "p90": 0.16,
+      "max": 0.8
+    },
+    "eat_bouts": 50,
+    "eat_bouts_with_wake": 50,
+    "eat_latency_s": {
+      "median": 0.0,
+      "p90": 0.25
+    }
+  }
+}

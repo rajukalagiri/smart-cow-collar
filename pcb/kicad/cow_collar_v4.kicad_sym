@@ -1,0 +1,852 @@
+(kicad_symbol_lib
+  (version 20231120)
+  (generator "cow_collar_v4_gen")
+  (generator_version "9.0")
+  (symbol "PB-03F"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 16.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "PB-03F"
+      (at 0 -16.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "cow_collar_v4:PB-03F"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Ai-Thinker PB-03F BLE module (PHY6252). Footprint UNVERIFIED - see research/FOOTPRINT_NOTES.md"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "PB-03F_0_1"
+      (rectangle
+        (start -8.89 11.43)
+        (end 8.89 -11.43)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "PB-03F_1_1"
+      (pin input line
+        (at -11.43 8.89 0)
+        (length 2.54)
+        (name "P15"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at -11.43 6.35 0)
+        (length 2.54)
+        (name "P11/SCL_BB"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at -11.43 3.81 0)
+        (length 2.54)
+        (name "P31/VBAT_EN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -11.43 1.27 0)
+        (length 2.54)
+        (name "P7/ACC_INT1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -11.43 -1.27 0)
+        (length 2.54)
+        (name "P32/TAMPER"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at -11.43 -3.81 0)
+        (length 2.54)
+        (name "P33"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at -11.43 -6.35 0)
+        (length 2.54)
+        (name "P14/SDA_BB"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at -11.43 -8.89 0)
+        (length 2.54)
+        (name "VDD"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 11.43 8.89 180)
+        (length 2.54)
+        (name "P9/UART_TX"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "22"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 11.43 6.35 180)
+        (length 2.54)
+        (name "P10/UART_RX"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "21"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 11.43 3.81 180)
+        (length 2.54)
+        (name "P24/INT2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "20"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 11.43 1.27 180)
+        (length 2.54)
+        (name "P23/VBAT_ADC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "19"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 11.43 -1.27 180)
+        (length 2.54)
+        (name "P20"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "18"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 11.43 -3.81 180)
+        (length 2.54)
+        (name "P3/SWDCLK"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "17"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 11.43 -6.35 180)
+        (length 2.54)
+        (name "P2/SWDIO"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "16"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 11.43 -8.89 180)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "15"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -6.35 -13.97 90)
+        (length 2.54)
+        (name "P16"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -3.81 -13.97 90)
+        (length 2.54)
+        (name "P17"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -1.27 -13.97 90)
+        (length 2.54)
+        (name "P18/LED_R"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 1.27 -13.97 90)
+        (length 2.54)
+        (name "P0"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at 3.81 -13.97 90)
+        (length 2.54)
+        (name "P34/SUP_OUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 6.35 -13.97 90)
+        (length 2.54)
+        (name "NC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "LIS2DW12TR"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 12.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "LIS2DW12TR"
+      (at 0 -12.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "ST 3-axis accelerometer LIS2DW12TR"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "LIS2DW12TR_0_1"
+      (rectangle
+        (start -7.62 7.62)
+        (end 7.62 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "LIS2DW12TR_1_1"
+      (pin input line
+        (at -10.16 3.81 0)
+        (length 2.54)
+        (name "SCL/SPC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at -10.16 1.27 0)
+        (length 2.54)
+        (name "SDA/SDI"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -10.16 -1.27 0)
+        (length 2.54)
+        (name "CS"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -10.16 -3.81 0)
+        (length 2.54)
+        (name "SDO/SA0"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 10.16 1.27 180)
+        (length 2.54)
+        (name "INT1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 10.16 -1.27 180)
+        (length 2.54)
+        (name "INT2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at -1.27 10.16 270)
+        (length 2.54)
+        (name "VDD"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 1.27 10.16 270)
+        (length 2.54)
+        (name "VDD_IO"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -3.81 -10.16 90)
+        (length 2.54)
+        (name "NC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at -1.27 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 1.27 -10.16 90)
+        (length 2.54)
+        (name "RES"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 3.81 -10.16 90)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "REED_59170"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SW"
+      (at 0 7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "REED_59170"
+      (at 0 -7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "cow_collar_v4:Reed_59170"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Littelfuse 59170 reed switch, normally open"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "REED_59170_0_1"
+      (rectangle
+        (start -3.81 2.54)
+        (end 3.81 -2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "REED_59170_1_1"
+      (pin passive line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 6.35 0 180)
+        (length 2.54)
+        (name "2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "AO3401A_GSD"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 0 7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "AO3401A_GSD"
+      (at 0 -7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "P-channel MOSFET, reverse-polarity"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "AO3401A_GSD_0_1"
+      (rectangle
+        (start -3.81 2.54)
+        (end 3.81 -2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "AO3401A_GSD_1_1"
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "G"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -5.08 90)
+        (length 2.54)
+        (name "D"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "2N7002_GSD"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 0 7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "2N7002_GSD"
+      (at 0 -7.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "N-channel MOSFET, magnet-reset bleed"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "2N7002_GSD_0_1"
+      (rectangle
+        (start -3.81 2.54)
+        (end 3.81 -2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "2N7002_GSD_1_1"
+      (pin input line
+        (at -6.35 0 0)
+        (length 2.54)
+        (name "G"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "S"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -5.08 90)
+        (length 2.54)
+        (name "D"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "TPS3839_DBZ"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 8.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TPS3839_DBZ"
+      (at 0 -8.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "TI TPS3839K33DBZR supervisor, SOT-23-3, active-low RESET"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "TPS3839_DBZ_0_1"
+      (rectangle
+        (start -5.08 3.81)
+        (end 5.08 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS3839_DBZ_1_1"
+      (pin power_in line
+        (at -7.62 0 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output line
+        (at 7.62 1.27 180)
+        (length 2.54)
+        (name "RESET"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 7.62 -1.27 180)
+        (length 2.54)
+        (name "VDD"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+  (symbol "TC2030_SWD_V2"
+    (pin_names
+      (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 11.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TC2030_SWD_V2"
+      (at 0 -11.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Description" "Tag-Connect SWD + UART (no NRST on PB-03F)"
+      (at 0 0 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (symbol "TC2030_SWD_V2_0_1"
+      (rectangle
+        (start -5.08 6.35)
+        (end 5.08 -6.35)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TC2030_SWD_V2_1_1"
+      (pin passive line
+        (at -7.62 6.35 0)
+        (length 2.54)
+        (name "VCC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -7.62 3.81 0)
+        (length 2.54)
+        (name "SWDIO"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -7.62 1.27 0)
+        (length 2.54)
+        (name "SWCLK"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -7.62 -1.27 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -7.62 -3.81 0)
+        (length 2.54)
+        (name "UART_TX"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -7.62 -6.35 0)
+        (length 2.54)
+        (name "UART_RX"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))))

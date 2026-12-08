@@ -1,0 +1,170 @@
+[
+  {
+    "name": "ADC total error with C7 (mV)",
+    "got": 0.94,
+    "want": 0.94,
+    "ok": true
+  },
+  {
+    "name": "brown-out 3.3V/300ohm/57uF Vmin (V)",
+    "got": 2.961,
+    "want": 2.961,
+    "ok": true
+  },
+  {
+    "name": "brown-out 3.0V/300ohm/57uF Vmin (V)",
+    "got": 2.661,
+    "want": 2.66,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 accuracy",
+    "got": 0.84,
+    "want": 0.84,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 macro_f1",
+    "got": 0.811,
+    "want": 0.811,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 walking F1",
+    "got": 0.83,
+    "want": 0.83,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 walking recall",
+    "got": 0.814,
+    "want": 0.814,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 eating F1",
+    "got": 0.761,
+    "want": 0.761,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 eating recall",
+    "got": 0.667,
+    "want": 0.667,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 rumination F1",
+    "got": 0.777,
+    "want": 0.777,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 rumination recall",
+    "got": 0.756,
+    "want": 0.756,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 resting F1",
+    "got": 0.875,
+    "want": 0.875,
+    "ok": true
+  },
+  {
+    "name": "classifier forest300 resting recall",
+    "got": 0.908,
+    "want": 0.908,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 accuracy",
+    "got": 0.796,
+    "want": 0.796,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 macro_f1",
+    "got": 0.772,
+    "want": 0.772,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 walking F1",
+    "got": 0.772,
+    "want": 0.772,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 walking recall",
+    "got": 0.73,
+    "want": 0.73,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 eating F1",
+    "got": 0.736,
+    "want": 0.736,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 eating recall",
+    "got": 0.676,
+    "want": 0.676,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 rumination F1",
+    "got": 0.747,
+    "want": 0.747,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 rumination recall",
+    "got": 0.81,
+    "want": 0.81,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 resting F1",
+    "got": 0.832,
+    "want": 0.832,
+    "ok": true
+  },
+  {
+    "name": "classifier tree6 resting recall",
+    "got": 0.833,
+    "want": 0.833,
+    "ok": true
+  },
+  {
+    "name": "wake MOV bouts detected",
+    "got": 195,
+    "want": 195,
+    "ok": true
+  },
+  {
+    "name": "wake MOV bouts total",
+    "got": 195,
+    "want": 195,
+    "ok": true
+  },
+  {
+    "name": "wake false-wake window rate",
+    "got": 0.4599,
+    "want": 0.4599,
+    "ok": true
+  },
+  {
+    "name": "wake false wakes / stationary hour",
+    "got": 165.56,
+    "want": 165.56,
+    "ok": true
+  },
+  {
+    "name": "wake MOV latency p90",
+    "got": 0.24,
+    "want": 0.24,
+    "ok": true
+  }
+]

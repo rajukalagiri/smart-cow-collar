@@ -1,0 +1,4692 @@
+(kicad_sch
+  (version 20231120)
+  (generator "eeschema")
+  (generator_version "9.0")
+  (uuid "19cb9a53-ee46-444a-9246-9290fd8ab20f")
+  (paper "A3")
+  (title_block
+    (title "Smart Cow Collar v4.4 - BLE Coded PHY (PB-03F)")
+    (date "2026-11-30")
+    (rev "4.4"))
+  (lib_symbols
+    (symbol "cow_collar_v4:PB-03F"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 16.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PB-03F"
+        (at 0 -16.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "cow_collar_v4:PB-03F"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Ai-Thinker PB-03F BLE module (PHY6252). Footprint UNVERIFIED - see research/FOOTPRINT_NOTES.md"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "PB-03F_0_1"
+        (rectangle
+          (start -8.89 11.43)
+          (end 8.89 -11.43)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "PB-03F_1_1"
+        (pin input line
+          (at -11.43 8.89 0)
+          (length 2.54)
+          (name "P15"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -11.43 6.35 0)
+          (length 2.54)
+          (name "P11/SCL_BB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at -11.43 3.81 0)
+          (length 2.54)
+          (name "P31/VBAT_EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -11.43 1.27 0)
+          (length 2.54)
+          (name "P7/ACC_INT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -11.43 -1.27 0)
+          (length 2.54)
+          (name "P32/TAMPER"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at -11.43 -3.81 0)
+          (length 2.54)
+          (name "P33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -11.43 -6.35 0)
+          (length 2.54)
+          (name "P14/SDA_BB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -11.43 -8.89 0)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 11.43 8.89 180)
+          (length 2.54)
+          (name "P9/UART_TX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 11.43 6.35 180)
+          (length 2.54)
+          (name "P10/UART_RX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 11.43 3.81 180)
+          (length 2.54)
+          (name "P24/INT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 11.43 1.27 180)
+          (length 2.54)
+          (name "P23/VBAT_ADC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 11.43 -1.27 180)
+          (length 2.54)
+          (name "P20"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 11.43 -3.81 180)
+          (length 2.54)
+          (name "P3/SWDCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 11.43 -6.35 180)
+          (length 2.54)
+          (name "P2/SWDIO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 11.43 -8.89 180)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -6.35 -13.97 90)
+          (length 2.54)
+          (name "P16"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -3.81 -13.97 90)
+          (length 2.54)
+          (name "P17"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -1.27 -13.97 90)
+          (length 2.54)
+          (name "P18/LED_R"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 1.27 -13.97 90)
+          (length 2.54)
+          (name "P0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at 3.81 -13.97 90)
+          (length 2.54)
+          (name "P34/SUP_OUT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 6.35 -13.97 90)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "cow_collar_v4:LIS2DW12TR"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 12.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LIS2DW12TR"
+        (at 0 -12.62 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "ST 3-axis accelerometer LIS2DW12TR"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "LIS2DW12TR_0_1"
+        (rectangle
+          (start -7.62 7.62)
+          (end 7.62 -7.62)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "LIS2DW12TR_1_1"
+        (pin input line
+          (at -10.16 3.81 0)
+          (length 2.54)
+          (name "SCL/SPC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -10.16 1.27 0)
+          (length 2.54)
+          (name "SDA/SDI"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 -1.27 0)
+          (length 2.54)
+          (name "CS"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -10.16 -3.81 0)
+          (length 2.54)
+          (name "SDO/SA0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 1.27 180)
+          (length 2.54)
+          (name "INT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 -1.27 180)
+          (length 2.54)
+          (name "INT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -1.27 10.16 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 1.27 10.16 270)
+          (length 2.54)
+          (name "VDD_IO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -3.81 -10.16 90)
+          (length 2.54)
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -1.27 -10.16 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 1.27 -10.16 90)
+          (length 2.54)
+          (name "RES"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 3.81 -10.16 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "cow_collar_v4:AO3401A_GSD"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Q"
+        (at 0 7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "AO3401A_GSD"
+        (at 0 -7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "P-channel MOSFET, reverse-polarity"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "AO3401A_GSD_0_1"
+        (rectangle
+          (start -3.81 2.54)
+          (end 3.81 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "AO3401A_GSD_1_1"
+        (pin input line
+          (at -6.35 0 0)
+          (length 2.54)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "D"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "cow_collar_v4:2N7002_GSD"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "Q"
+        (at 0 7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "2N7002_GSD"
+        (at 0 -7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "N-channel MOSFET, magnet-reset bleed"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "2N7002_GSD_0_1"
+        (rectangle
+          (start -3.81 2.54)
+          (end 3.81 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "2N7002_GSD_1_1"
+        (pin input line
+          (at -6.35 0 0)
+          (length 2.54)
+          (name "G"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 5.08 270)
+          (length 2.54)
+          (name "S"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -5.08 90)
+          (length 2.54)
+          (name "D"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "cow_collar_v4:REED_59170"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 0 7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "REED_59170"
+        (at 0 -7.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "cow_collar_v4:Reed_59170"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Littelfuse 59170 reed switch, normally open"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "REED_59170_0_1"
+        (rectangle
+          (start -3.81 2.54)
+          (end 3.81 -2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "REED_59170_1_1"
+        (pin passive line
+          (at -6.35 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 6.35 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Device:LED"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Sim.Pins" "1=K 2=A"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "cow_collar_v4:TPS3839_DBZ"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 8.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TPS3839_DBZ"
+        (at 0 -8.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "TI TPS3839K33DBZR supervisor, SOT-23-3, active-low RESET"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "TPS3839_DBZ_0_1"
+        (rectangle
+          (start -5.08 3.81)
+          (end 5.08 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "TPS3839_DBZ_1_1"
+        (pin power_in line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 7.62 1.27 180)
+          (length 2.54)
+          (name "RESET"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 7.62 -1.27 180)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "cow_collar_v4:TC2030_SWD_V2"
+      (pin_names
+        (offset 1.016))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 11.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TC2030_SWD_V2"
+        (at 0 -11.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Tag-Connect SWD + UART (no NRST on PB-03F)"
+        (at 0 0 0)
+        (effects hide
+          (font
+            (size 1.27 1.27))))
+      (symbol "TC2030_SWD_V2_0_1"
+        (rectangle
+          (start -5.08 6.35)
+          (end 5.08 -6.35)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "TC2030_SWD_V2_1_1"
+        (pin passive line
+          (at -7.62 6.35 0)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 3.81 0)
+          (length 2.54)
+          (name "SWDIO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 1.27 0)
+          (length 2.54)
+          (name "SWCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -1.27 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -3.81 0)
+          (length 2.54)
+          (name "UART_TX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -6.35 0)
+          (length 2.54)
+          (name "UART_RX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "Connector:TestPoint"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.762)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "test point"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:PWR_FLAG"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no)))
+  (no_connect
+    (at 67.31 100.33)
+    (uuid "4f1f6a31-34b3-43a0-9ad4-eedb8a90dd65"))
+  (wire
+    (pts
+      (xy 67.31 102.87)
+      (xy 64.77 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "074a1856-4a2b-44ef-9397-9527e73013df"))
+  (label "SCL"
+    (at 64.77 102.87 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ff4a982d-4d2f-481a-a30c-cd47d92cf2c3"))
+  (wire
+    (pts
+      (xy 67.31 105.41)
+      (xy 64.77 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "17a4d05e-32d1-4e2b-bc21-b1ddb509c97d"))
+  (label "VBAT_EN"
+    (at 64.77 105.41 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "a211c573-c944-456a-8744-2e3d0859d324"))
+  (wire
+    (pts
+      (xy 67.31 107.95)
+      (xy 64.77 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "63caf64d-c23d-4414-a5c8-8fda97c7ed1b"))
+  (label "ACC_INT1"
+    (at 64.77 107.95 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "73dc18a0-2f6f-46b1-b237-15fb13c79370"))
+  (wire
+    (pts
+      (xy 67.31 110.49)
+      (xy 64.77 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dd0839a3-2037-4a41-99a5-c600ace93c28"))
+  (label "TAMPER"
+    (at 64.77 110.49 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "b4a93c23-0206-4502-bad6-12206851eb7f"))
+  (no_connect
+    (at 67.31 113.03)
+    (uuid "8c3e57a8-dc2b-44d9-88b9-99a19d8e7667"))
+  (wire
+    (pts
+      (xy 67.31 115.57)
+      (xy 64.77 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1f8b759a-ff53-4b82-9d94-64cf1b770c56"))
+  (label "SDA"
+    (at 64.77 115.57 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ad487a4c-5a2a-4cae-939f-c417602e3804"))
+  (wire
+    (pts
+      (xy 67.31 118.11)
+      (xy 64.77 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ebad8ac3-5a1c-4e4f-a207-31de39dad7be"))
+  (label "VDD"
+    (at 64.77 118.11 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "2c4ba3eb-7031-497f-a014-c11035363912"))
+  (wire
+    (pts
+      (xy 90.17 100.33)
+      (xy 92.71 100.33))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0a9a8c2f-bf67-4011-8ce4-55943ac4adef"))
+  (label "UART_TX"
+    (at 92.71 100.33 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "fd8ae27b-c1e6-4be5-a21b-437433b95203"))
+  (wire
+    (pts
+      (xy 90.17 102.87)
+      (xy 92.71 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cdba19f5-a0cb-4fb9-86a6-b1659d1374d6"))
+  (label "UART_RX"
+    (at 92.71 102.87 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "ff7defd0-0214-4721-90d2-40c4d97447c7"))
+  (wire
+    (pts
+      (xy 90.17 105.41)
+      (xy 92.71 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "99fe79ea-a099-4a46-90b1-f5a14c72922b"))
+  (label "ACC_INT2"
+    (at 92.71 105.41 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "bf93debc-f390-47b5-aa14-268656acee20"))
+  (wire
+    (pts
+      (xy 90.17 107.95)
+      (xy 92.71 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5b966420-6ad6-4150-b9e2-f4a17afab768"))
+  (label "VBAT_ADC"
+    (at 92.71 107.95 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "fe4e8714-ae38-4cfe-affa-4194c603a1f8"))
+  (no_connect
+    (at 90.17 110.49)
+    (uuid "abd13ff2-7db6-485b-8580-dbc4a716cb40"))
+  (wire
+    (pts
+      (xy 90.17 113.03)
+      (xy 92.71 113.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "288ecb7e-ec01-4355-97f4-70cdbe83723a"))
+  (label "SWDCLK"
+    (at 92.71 113.03 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "7d67bc2c-5aa4-44ae-84aa-8f8ca2aa618d"))
+  (wire
+    (pts
+      (xy 90.17 115.57)
+      (xy 92.71 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d1b53747-6b6f-461b-ae81-4e9ac28a6934"))
+  (label "SWDIO"
+    (at 92.71 115.57 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5ae64e08-8b64-4bfd-a024-1cd940ac0b6e"))
+  (wire
+    (pts
+      (xy 90.17 118.11)
+      (xy 92.71 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e3e4747a-fb53-4a47-bccd-69e13ed6bea7"))
+  (label "GND"
+    (at 92.71 118.11 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0c1e9474-fe15-4958-8395-f60edc82d1dd"))
+  (no_connect
+    (at 72.39 123.19)
+    (uuid "247ffd04-abcf-4917-aeff-a1fb81c3112c"))
+  (no_connect
+    (at 74.93 123.19)
+    (uuid "a7c87d74-db79-4bbf-9956-ae2bed4fe325"))
+  (wire
+    (pts
+      (xy 77.47 123.19)
+      (xy 77.47 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2a799d5-779b-472f-9f2d-47976333d814"))
+  (label "LED_R"
+    (at 77.47 125.73 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "24bf57bb-cacc-41a0-9f60-7e1c6b321236"))
+  (no_connect
+    (at 80.01 123.19)
+    (uuid "de2eee82-7664-4b01-8522-93838590e862"))
+  (wire
+    (pts
+      (xy 82.55 123.19)
+      (xy 82.55 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cf1fdadd-ac3e-4730-8dae-fd6532a578bb"))
+  (label "SUP_OUT"
+    (at 82.55 125.73 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "01b9ccb4-e0c5-4a54-ab01-52fa599efcb1"))
+  (no_connect
+    (at 85.09 123.19)
+    (uuid "de6ff310-6be9-414a-91b4-1cc8faa084a2"))
+  (symbol
+    (lib_id "cow_collar_v4:PB-03F")
+    (at 78.74 109.22 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b90f492e-1d69-4226-bda7-81533a8a59d3")
+    (property "Reference" "U1"
+      (at 78.74 95.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "PB-03F"
+      (at 78.74 123.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "cow_collar_v4:PB-03F"
+      (at 78.74 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 78.74 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C2980027"
+      (at 78.74 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Ai-Thinker PB-03F (Phyplus PHY6252, BLE Coded PHY)"
+      (at 78.74 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "aa06a062-408c-42ec-923d-8fbce9886a30"))
+    (pin "2"
+      (uuid "757ca0f6-8119-400e-a96d-33c880ca9e5a"))
+    (pin "3"
+      (uuid "6ff43e40-c2be-4c17-b50b-77f4737d21a7"))
+    (pin "4"
+      (uuid "a649428d-8d67-497e-bb4f-8d418f234256"))
+    (pin "5"
+      (uuid "b2c0592d-eda1-42bc-948b-2b19cccde8a6"))
+    (pin "6"
+      (uuid "1efd0ee9-bc58-43d9-b0da-474e10c29d60"))
+    (pin "7"
+      (uuid "e2f6cd4d-5164-497e-87cb-056d648058a6"))
+    (pin "8"
+      (uuid "f024184f-c07a-450a-ad17-5a2e99837b2d"))
+    (pin "22"
+      (uuid "4bbf37a9-49fb-4139-ac9c-a43d80308afa"))
+    (pin "21"
+      (uuid "4ca2d89c-8f53-4ebd-823d-7548f4c7e24b"))
+    (pin "20"
+      (uuid "888b1882-0acb-44dc-bf6e-1da92974a1dd"))
+    (pin "19"
+      (uuid "83c5f546-f18a-4265-95d6-dd93f7b1316c"))
+    (pin "18"
+      (uuid "a9fff75c-6f1b-4cda-9475-864a0ee5a285"))
+    (pin "17"
+      (uuid "3d80b92e-9ee8-4d99-a050-99dc6f033c48"))
+    (pin "16"
+      (uuid "a5158307-8467-4b8b-a1ba-df2bf1650f72"))
+    (pin "15"
+      (uuid "a2e3d7e9-9495-4808-b7a7-ada58a60300d"))
+    (pin "9"
+      (uuid "70c92564-66a6-482a-ab7c-a8fb1bd2c101"))
+    (pin "10"
+      (uuid "40991ad0-f8c2-4dde-b9f4-f34501cc3156"))
+    (pin "11"
+      (uuid "027a84ca-23ae-43ae-acf3-5cd87d600a26"))
+    (pin "12"
+      (uuid "02af559b-fef2-4354-96f6-418ecda9df35"))
+    (pin "13"
+      (uuid "fe64f81d-a727-41bd-a942-32fbfd8401b1"))
+    (pin "14"
+      (uuid "84e96494-1961-4b90-ac3c-0892ec26f91d"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "U1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 190.5 105.41)
+      (xy 187.96 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b6a78c5c-5227-4459-82f2-aa8d24d42341"))
+  (label "SCL"
+    (at 187.96 105.41 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ee9a85b8-9770-4de7-ace7-6243ee09ddcf"))
+  (wire
+    (pts
+      (xy 190.5 107.95)
+      (xy 187.96 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f1f1dd2b-4bae-4c86-befb-58f194a09a5c"))
+  (label "SDA"
+    (at 187.96 107.95 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f25282ca-97a7-49e0-8f34-6b860185ee37"))
+  (wire
+    (pts
+      (xy 190.5 110.49)
+      (xy 187.96 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "48578f6a-5294-42a9-9000-87437460e563"))
+  (label "VDD"
+    (at 187.96 110.49 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "971a6bd0-8616-46ce-8f1b-fad9839c6cf7"))
+  (wire
+    (pts
+      (xy 190.5 113.03)
+      (xy 187.96 113.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a87814e0-754f-441d-9dc9-d618e0f1dee6"))
+  (label "GND"
+    (at 187.96 113.03 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "7a9244b5-4743-41e8-bf7d-c04e8d52d3fd"))
+  (wire
+    (pts
+      (xy 210.82 107.95)
+      (xy 213.36 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e68eae51-7685-43a3-a43c-683b45fa9447"))
+  (label "ACC_INT1"
+    (at 213.36 107.95 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "464c52af-0ac4-43b0-9de9-9db9b960ffec"))
+  (wire
+    (pts
+      (xy 210.82 110.49)
+      (xy 213.36 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9936ba22-174a-4534-8a1a-df553b6ecd90"))
+  (label "ACC_INT2"
+    (at 213.36 110.49 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "998a1b9f-1481-4272-bc9f-ebedfd9c23f8"))
+  (wire
+    (pts
+      (xy 199.39 99.06)
+      (xy 199.39 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cba64981-f191-4398-9dde-36f7e55ddba4"))
+  (label "VDD"
+    (at 199.39 96.52 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "75bb17b4-7e3e-4f80-965b-34c6efbd9a57"))
+  (wire
+    (pts
+      (xy 201.93 99.06)
+      (xy 201.93 96.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "24fde27c-88f7-4553-a040-e7701d664630"))
+  (label "VDD"
+    (at 201.93 96.52 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "52d1bc74-d9e0-4e8b-9aa7-f5a7722ddfd7"))
+  (wire
+    (pts
+      (xy 196.85 119.38)
+      (xy 196.85 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "16a0caaa-02e2-417c-a6a2-2714799e3861"))
+  (label "GND"
+    (at 196.85 121.92 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ca48421c-a02f-4812-9124-55b0fe45a22a"))
+  (wire
+    (pts
+      (xy 199.39 119.38)
+      (xy 199.39 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d6c4a1e-042e-4328-820a-a516e2daeef9"))
+  (label "GND"
+    (at 199.39 121.92 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "9658f1f5-f457-4f9d-a409-b471d414abc4"))
+  (wire
+    (pts
+      (xy 201.93 119.38)
+      (xy 201.93 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c82fd653-e655-47cd-b780-6627ee31ff4e"))
+  (label "GND"
+    (at 201.93 121.92 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "29650fde-25f3-438c-a8c7-79dd07da144d"))
+  (wire
+    (pts
+      (xy 204.47 119.38)
+      (xy 204.47 121.92))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ccb1326c-15fa-4f8e-804d-4a6b6014fafd"))
+  (label "GND"
+    (at 204.47 121.92 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "fbcce387-37b1-4600-935f-16f2d231cf81"))
+  (symbol
+    (lib_id "cow_collar_v4:LIS2DW12TR")
+    (at 200.66 109.22 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "30e12f42-354c-4ed9-b469-e1b7bfe7bf31")
+    (property "Reference" "U2"
+      (at 200.66 95.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "LIS2DW12TR"
+      (at 200.66 123.22 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_LGA:LGA-12_2x2mm_P0.5mm"
+      (at 200.66 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 200.66 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C189624"
+      (at 200.66 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "ST LIS2DW12TR"
+      (at 200.66 109.22 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "3400731e-02e2-4cbb-9004-007aa66f4e32"))
+    (pin "4"
+      (uuid "d452fa57-a129-48ac-8ccc-c25835c1fcb1"))
+    (pin "2"
+      (uuid "dad0ad49-2c74-4b8c-9874-c7731b88d022"))
+    (pin "3"
+      (uuid "4c02fd78-9e75-424f-8d91-b0351a38c7cc"))
+    (pin "12"
+      (uuid "a12bf4ee-ff85-4d53-bc96-c1d896db09ec"))
+    (pin "11"
+      (uuid "4398f8d8-a982-4bd2-8228-9ccec42fc465"))
+    (pin "9"
+      (uuid "b23b8b2e-c98c-40ca-b167-eb637a46d924"))
+    (pin "10"
+      (uuid "82d05fb0-e874-40ed-b468-2d2b96fc7683"))
+    (pin "5"
+      (uuid "5905d3ab-f987-421a-a989-e1c6507e9566"))
+    (pin "6"
+      (uuid "2024e91a-c9b4-44ea-b38c-ffc940b65e81"))
+    (pin "7"
+      (uuid "b19e124f-0db4-4d04-bb75-452903d35663"))
+    (pin "8"
+      (uuid "fdb6de3a-fbcc-43d3-8728-949366089755"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "U2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 34.29 200.66)
+      (xy 31.75 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1098cc28-4650-4101-9a82-fad6239887a5"))
+  (label "Q1_G"
+    (at 31.75 200.66 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "735cc0ac-7112-4718-ba81-372a59a134d6"))
+  (wire
+    (pts
+      (xy 40.64 195.58)
+      (xy 40.64 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "616db0a7-1ed9-4a96-a8c8-b7c0fcba1c34"))
+  (label "VDD"
+    (at 40.64 193.04 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "dc9df5b4-139c-4181-a925-9392cf5ee631"))
+  (wire
+    (pts
+      (xy 40.64 205.74)
+      (xy 40.64 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "42f35524-9248-477d-b673-7bfa549f0083"))
+  (label "VBAT_SW"
+    (at 40.64 208.28 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "92f184b9-85f1-42d9-a622-89ff4b05017c"))
+  (symbol
+    (lib_id "cow_collar_v4:AO3401A_GSD")
+    (at 40.64 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "f6e84ae3-019c-4911-8116-95eb8ba1216b")
+    (property "Reference" "Q1"
+      (at 40.64 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "AO3401A"
+      (at 40.64 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 40.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 40.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15127"
+      (at 40.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "AOS AO3401A (reverse-polarity P-FET, SAFER variant only - DNP in Cheapest; LINK1 fitted instead)"
+      (at 40.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "7a9c9fb3-22b6-4302-97c5-2ea7415c652b"))
+    (pin "2"
+      (uuid "6fcc1d5e-a02f-40ed-80ed-2209c17317b8"))
+    (pin "3"
+      (uuid "bde9aec8-8bdb-4fa7-86f8-df3e5954ea09"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "Q1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 59.69 200.66)
+      (xy 57.15 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "06f5100a-6bbd-4539-bf41-dc53a4534a33"))
+  (label "Q2_G"
+    (at 57.15 200.66 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "a9466a65-c04b-4b71-9b29-e92197dd2460"))
+  (wire
+    (pts
+      (xy 66.04 195.58)
+      (xy 66.04 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "284a832e-bcba-4cc2-a162-f9857680d499"))
+  (label "VBAT_RAW"
+    (at 66.04 193.04 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "ed45e274-58e9-4650-8b69-2a5021097cb5"))
+  (wire
+    (pts
+      (xy 66.04 205.74)
+      (xy 66.04 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "84247968-1631-4d02-b0ab-ba4d67709132"))
+  (label "VBAT_SW"
+    (at 66.04 208.28 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "955fb380-9a55-4fe5-a6a3-975912a1bdf9"))
+  (symbol
+    (lib_id "cow_collar_v4:AO3401A_GSD")
+    (at 66.04 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0b33e36e-21ce-41f7-9ca8-54f41f54f059")
+    (property "Reference" "Q2"
+      (at 66.04 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "AO3401A"
+      (at 66.04 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 66.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 66.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15127"
+      (at 66.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "AOS AO3401A (power-cycle P-FET, 2nd)"
+      (at 66.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "47e604ce-4c0d-42d2-ad54-356733eb5323"))
+    (pin "2"
+      (uuid "4570e02c-8824-4a34-a19c-bbb6a4d4a767"))
+    (pin "3"
+      (uuid "ca545c51-7660-45c0-9c47-f1c64f9df15f"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "Q2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 196.85)
+      (xy 91.44 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b62d3fc1-ac00-44f6-834d-036f6449854a"))
+  (label "VBAT_SW"
+    (at 91.44 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "df49e40d-2b83-4ca5-b2c6-fe03fbf6fd75"))
+  (wire
+    (pts
+      (xy 91.44 204.47)
+      (xy 91.44 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "26053244-9357-442c-aeb7-4f07340547af"))
+  (label "VDD"
+    (at 91.44 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "fd86c78b-d620-4778-9498-78b5d45010da"))
+  (symbol
+    (lib_id "Device:R")
+    (at 91.44 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "709b6e85-0344-4b38-a4c4-ded2fdd1a96f")
+    (property "Reference" "LINK1"
+      (at 91.44 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "0R"
+      (at 91.44 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 91.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 91.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Yageo RC0402JR-070RL 0R jumper 0402 1/16W (copper link VBAT_SW->VDD, Cheapest only; DNP in Safer where Q1 is fitted. MPN verified via distributor listings 30 Nov 2026; LCSC C-number NOT found in jlcsearch index or web search - hand-fit any 0R 0402 or a wire link, re-check LCSC at order time. v4.4: the brief's preferred copper trace bridge was NOT used - a copper bridge is permanent and cannot be DNP in Safer, so it would bypass Q1's reverse-polarity protection on the same PCB)"
+      (at 91.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "9eec29a5-d300-404c-9fc8-d2369dc8f34a"))
+    (pin "2"
+      (uuid "1fa76bc7-d8b5-4d37-b531-ef5b491bfee3"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "LINK1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 110.49 200.66)
+      (xy 107.95 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cc31253a-09d9-47f6-a764-2d409d62a965"))
+  (label "Q2_G"
+    (at 107.95 200.66 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "71309102-db12-4ed6-a89f-bd356d1f43bb"))
+  (wire
+    (pts
+      (xy 116.84 195.58)
+      (xy 116.84 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a670dfec-274e-4fc7-b86b-b08530cb18f9"))
+  (label "GND"
+    (at 116.84 193.04 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a0ea814c-b6bb-413e-b36c-13dc26794154"))
+  (wire
+    (pts
+      (xy 116.84 205.74)
+      (xy 116.84 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0a3761f5-f1d7-427d-b272-824fbf23a0b3"))
+  (label "VDD_BLEED"
+    (at 116.84 208.28 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "6603f5e1-486a-4aff-b28c-734e32c40f48"))
+  (symbol
+    (lib_id "cow_collar_v4:2N7002_GSD")
+    (at 116.84 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "28b73615-ac49-4872-8a89-d095532c2d7c")
+    (property "Reference" "Q3"
+      (at 116.84 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "2N7002"
+      (at 116.84 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 116.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 116.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C8545"
+      (at 116.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "JSCJ 2N7002 N-MOSFET SOT-23 60V (magnet-reset bleed FET, v4.4 NEW: gate->/Q2_G, source->GND, drain->/VDD_BLEED; with reed open Q3 is OFF, 0 uA; with reed closed Q3 discharges VDD through R15, sim ~46 ms to below UVLO. LCSC C8545 VERIFIED Basic on JLCPCB 30 Nov 2026; pinout 1=G 2=S 3=D per Vishay/ON Semi/NXP/Diodes Inc datasheets - JSCJ PDF itself not text-fetched)"
+      (at 116.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "bc47df0c-0888-4d64-aee0-07a4b553447d"))
+    (pin "2"
+      (uuid "2de4c4a7-1b7c-4e60-ae78-91c9d0003354"))
+    (pin "3"
+      (uuid "613d9533-7fee-4d40-a673-1fef13f05860"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "Q3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 142.24 196.85)
+      (xy 142.24 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "98488b5c-bc35-4e9f-aad3-153dded4c111"))
+  (label "VDD"
+    (at 142.24 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "5d4f282d-18ce-4fb4-8f1e-22bac68c8eda"))
+  (wire
+    (pts
+      (xy 142.24 204.47)
+      (xy 142.24 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e2c9c074-1c99-45fc-9ab1-c150ec3c65ee"))
+  (label "VDD_BLEED"
+    (at 142.24 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "8c2ceafb-1976-4aac-a254-f4e5912e2537"))
+  (symbol
+    (lib_id "Device:R")
+    (at 142.24 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ec8ec34c-e43b-410e-a68f-dd1d7d78f03b")
+    (property "Reference" "R15"
+      (at 142.24 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1k"
+      (at 142.24 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 142.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 142.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C11702"
+      (at 142.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1k 1% (bleed resistor /VDD -> /VDD_BLEED, v4.4 NEW; same part as R4)"
+      (at 142.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "4aa9ac99-f53a-451c-9edf-04b2d563b00c"))
+    (pin "2"
+      (uuid "d6c73bc6-fb34-4e55-aa73-9e147e21b6df"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R15")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 167.64 196.85)
+      (xy 167.64 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f7ddce1e-1b25-48f0-8a4c-aad17f8dbf5f"))
+  (label "VDD"
+    (at 167.64 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "fa2ece04-1c23-46ad-be69-bf9a411d0ae8"))
+  (wire
+    (pts
+      (xy 167.64 204.47)
+      (xy 167.64 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4d517750-09a6-412e-ab9b-faaacb7e64d7"))
+  (label "GND"
+    (at 167.64 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "bbf2cae8-90fb-44e2-9151-e485a6bedc4b"))
+  (symbol
+    (lib_id "Device:C")
+    (at 167.64 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ad1f3b8f-efea-477c-b151-a43fb64151c5")
+    (property "Reference" "C8"
+      (at 167.64 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "47uF"
+      (at 167.64 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 167.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 167.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C16780"
+      (at 167.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0805 47uF 6.3V X5R (second VDD bulk cap, v4.4 NEW; same part as C1, Samsung CL21A476MQYNNNE; total VDD bulk 104 uF nominal)"
+      (at 167.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "32940ce9-a381-475b-bc56-70db1499c0cb"))
+    (pin "2"
+      (uuid "c04245f9-1529-482f-a269-7d4ae6c8380b"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C8")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 193.04 196.85)
+      (xy 193.04 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fe0738b7-c539-45f6-aa6c-a8d7ce323115"))
+  (label "Q2_G"
+    (at 193.04 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "de86d6f3-7eb5-4e14-a250-bab255fb7e9d"))
+  (wire
+    (pts
+      (xy 193.04 204.47)
+      (xy 193.04 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c7ec6b2e-536b-455c-97d6-b7c66e31620c"))
+  (label "GND"
+    (at 193.04 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "8c81e265-0743-488c-98b8-8e7e9831eafe"))
+  (symbol
+    (lib_id "Device:R")
+    (at 193.04 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4d4f29cd-9ac6-4a8c-a4cd-c797bb71ce52")
+    (property "Reference" "R9"
+      (at 193.04 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1M"
+      (at 193.04 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 193.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 193.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C26083"
+      (at 193.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1M 1% (Q2 gate pull-down; v4.3 changed 10M 0603 -> 1M 0402, same part as R13/R14. Draws 3.6 uA only while the magnet is held on the reed)"
+      (at 193.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "d3286f2e-7b8d-4240-b474-3c9edb856251"))
+    (pin "2"
+      (uuid "589eb19b-dd0f-4299-80c0-98cbab6b980a"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R9")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 212.09 200.66)
+      (xy 209.55 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ad78375a-2179-4cfe-95cb-9008e76900eb"))
+  (label "Q2_G"
+    (at 209.55 200.66 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f8837122-305d-4ced-b21c-252e41203e3f"))
+  (wire
+    (pts
+      (xy 224.79 200.66)
+      (xy 227.33 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dea9a272-0189-4781-902e-75ca696b8e26"))
+  (label "VBAT_RAW"
+    (at 227.33 200.66 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "32a63fb8-a3f3-45a7-b192-377bad971863"))
+  (symbol
+    (lib_id "cow_collar_v4:REED_59170")
+    (at 218.44 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "11f53bd5-7e8f-466a-afe9-03ca84f76738")
+    (property "Reference" "SW1"
+      (at 218.44 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "REED"
+      (at 218.44 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "cow_collar_v4:Reed_59170"
+      (at 218.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 218.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C315909"
+      (at 218.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Littelfuse 59170-1-S-00-D reed switch, NO, 10-15 AT (gull-wing SMD)"
+      (at 218.44 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "6901c7d5-bbe0-4682-8d84-e624994ac4c7"))
+    (pin "2"
+      (uuid "ae0c095b-c9d3-49ee-8663-b3744986ba54"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "SW1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 243.84 196.85)
+      (xy 243.84 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "95c807b5-17b1-4d03-a279-32d902977239"))
+  (label "Q1_G"
+    (at 243.84 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "0f1acdfb-d031-4446-b544-b94ab81cb32b"))
+  (wire
+    (pts
+      (xy 243.84 204.47)
+      (xy 243.84 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cbec831e-da5a-442f-93f2-cc9242cb101a"))
+  (label "GND"
+    (at 243.84 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "d95d2766-946f-4e26-bd5c-ab91f9c2916f"))
+  (symbol
+    (lib_id "Device:R")
+    (at 243.84 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "4860a4ca-9c33-474a-9f72-fdb6fb602967")
+    (property "Reference" "R1"
+      (at 243.84 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100k"
+      (at 243.84 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 243.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 243.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25741"
+      (at 243.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 100k 1% (SAFER variant only - DNP in Cheapest)"
+      (at 243.84 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "431ecba1-8ef1-495a-b602-e9beed5d8f8b"))
+    (pin "2"
+      (uuid "8ef67d5d-7c11-4281-9e35-582c29402ef7"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 269.24 196.85)
+      (xy 269.24 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bf35ce51-7c34-41e6-9653-61b3f5b6aac8"))
+  (label "VDD"
+    (at 269.24 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "b88db036-0991-45d0-ab56-98f2d68a853e"))
+  (wire
+    (pts
+      (xy 269.24 204.47)
+      (xy 269.24 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2cc0389d-6a76-40dc-b4fa-56baec8dd55f"))
+  (label "GND"
+    (at 269.24 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "21000408-834c-4e90-ba74-f7f143dfcbdc"))
+  (symbol
+    (lib_id "Device:C")
+    (at 269.24 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "56254ded-96bf-49de-8e15-5059c84a0b88")
+    (property "Reference" "C1"
+      (at 269.24 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "47uF"
+      (at 269.24 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+      (at 269.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 269.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C16780"
+      (at 269.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0805 47uF 6.3V X5R"
+      (at 269.24 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "71714e02-a3f7-4a6f-9dd8-632ee6966353"))
+    (pin "2"
+      (uuid "a0262082-88bc-4fa2-8dbf-8a6582c832cb"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 294.64 196.85)
+      (xy 294.64 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dc7a204b-9516-461f-adcc-eb9e4aa7889f"))
+  (label "VDD"
+    (at 294.64 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "b2f3f81b-cb19-40dc-8594-a2a2de116073"))
+  (wire
+    (pts
+      (xy 294.64 204.47)
+      (xy 294.64 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dce9b34b-4ac3-43e0-83ef-d67ba27689ec"))
+  (label "GND"
+    (at 294.64 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "6262552e-5e8c-4365-af65-a0bd30b0d269"))
+  (symbol
+    (lib_id "Device:C")
+    (at 294.64 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ef8559c1-e973-40c2-927d-41e364ec4bff")
+    (property "Reference" "C2"
+      (at 294.64 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10uF"
+      (at 294.64 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 294.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 294.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C19702"
+      (at 294.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0603 10uF 10V X5R"
+      (at 294.64 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "df091e39-67da-448a-aff8-288306e61dc4"))
+    (pin "2"
+      (uuid "d5eb4d8e-420f-4731-8d29-ee78f705430b"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 320.04 196.85)
+      (xy 320.04 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f1847efd-5543-4829-ac6a-a89f8c3e1661"))
+  (label "VDD"
+    (at 320.04 194.31 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "239003ef-acef-4c76-b658-8ccd5a9278fb"))
+  (wire
+    (pts
+      (xy 320.04 204.47)
+      (xy 320.04 207.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "af31d3fc-de6b-4d8d-9c47-4e8a9e05f7f5"))
+  (label "GND"
+    (at 320.04 207.01 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "300b4eb0-92ba-484f-ad12-7c9faf11b32b"))
+  (symbol
+    (lib_id "Device:C")
+    (at 320.04 200.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c980196f-1163-4c6b-81dd-044a6cda6371")
+    (property "Reference" "C3"
+      (at 320.04 186.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 320.04 214.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 320.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 320.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 320.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic on JLCPCB 30 Nov 2026)"
+      (at 320.04 200.66 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "bc497bab-80aa-46de-bee8-ea208fdbe9c0"))
+    (pin "2"
+      (uuid "6075b4f3-73ec-48e0-a854-da6783bd0fab"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 40.64 234.95)
+      (xy 40.64 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cb636be0-f89f-4985-9346-5200ed1a99c4"))
+  (label "VDD"
+    (at 40.64 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "6e75b06f-aded-4b9f-8fac-e958300c3775"))
+  (wire
+    (pts
+      (xy 40.64 242.57)
+      (xy 40.64 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d5ce204b-2a2a-4f4c-abbb-07740f4d20f8"))
+  (label "GND"
+    (at 40.64 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "9f0cc819-4c93-4882-9cce-8a6727abbdc5"))
+  (symbol
+    (lib_id "Device:C")
+    (at 40.64 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2971acb4-27fb-4f41-b9f5-cfb4b9c28fa5")
+    (property "Reference" "C4"
+      (at 40.64 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 40.64 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 40.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 40.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 40.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic 30 Nov 2026)"
+      (at 40.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "8ab4b08b-7e00-4da1-abe3-7e19a30823e4"))
+    (pin "2"
+      (uuid "912fe53a-2074-4923-bb67-d11873d72778"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 66.04 234.95)
+      (xy 66.04 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ebbbd58b-dbc2-4af5-be4f-d326aa2a1cc1"))
+  (label "VDD"
+    (at 66.04 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "b98834c3-9773-48fa-9694-cb8016e3ba44"))
+  (wire
+    (pts
+      (xy 66.04 242.57)
+      (xy 66.04 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7beeb05c-eed0-47f8-97e5-cd698f337a5f"))
+  (label "GND"
+    (at 66.04 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "34fb021e-1684-42b9-b271-eb57ca74d40a"))
+  (symbol
+    (lib_id "Device:C")
+    (at 66.04 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "afff725d-9f65-4fb9-9a78-b5d0191fd84d")
+    (property "Reference" "C5"
+      (at 66.04 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 66.04 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 66.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 66.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 66.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (v4.3: replaces C60474, VERIFIED Basic 30 Nov 2026)"
+      (at 66.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "c087fbd9-02e9-4350-a293-d4de4ddb5c32"))
+    (pin "2"
+      (uuid "f6fca964-2e69-49eb-aaf6-81423fac317e"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 234.95)
+      (xy 91.44 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "47e1f5e0-7986-4db0-b44a-3c072b20911c"))
+  (label "VBAT_ADC"
+    (at 91.44 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "219b4c55-ef90-46c6-9409-dde87b7dbd33"))
+  (wire
+    (pts
+      (xy 91.44 242.57)
+      (xy 91.44 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "991dd6b6-141a-4123-a718-10994e74d0ca"))
+  (label "GND"
+    (at 91.44 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "b30225da-c551-4315-9944-37ef753c187b"))
+  (symbol
+    (lib_id "Device:C")
+    (at 91.44 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4335b785-a371-408b-9d37-ebd534f91408")
+    (property "Reference" "C7"
+      (at 91.44 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10nF"
+      (at 91.44 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 91.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 91.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C15195"
+      (at 91.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Samsung CL05B103KB5NNNC 0402 10nF +-10% 50V X7R (v4.3 NEW, S1 sim fix: VBAT_ADC filter to GND; VERIFIED Basic on JLCPCB 30 Nov 2026 - NOT the brief C1524, Extended)"
+      (at 91.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "f2501d9b-8b2c-451d-aefc-c5e87d13284f"))
+    (pin "2"
+      (uuid "711da2c8-7d33-4236-9197-895930d48fed"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C7")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 116.84 234.95)
+      (xy 116.84 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f57beb07-743d-4053-80b6-c0c18426365a"))
+  (label "SCL"
+    (at 116.84 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "9efeb455-ec4a-4e82-8230-4bf6d5714b14"))
+  (wire
+    (pts
+      (xy 116.84 242.57)
+      (xy 116.84 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6768d795-896c-490d-b3f8-22435c4138a0"))
+  (label "VDD"
+    (at 116.84 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "3cccae86-a839-42c7-a982-d606d7c3f946"))
+  (symbol
+    (lib_id "Device:R")
+    (at 116.84 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d69c03a7-056f-42e3-978f-f50497a72345")
+    (property "Reference" "R2"
+      (at 116.84 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 116.84 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 116.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 116.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25744"
+      (at 116.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 10k 1%"
+      (at 116.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "cabcae67-34ab-4c1b-9646-d32bd1cb1c32"))
+    (pin "2"
+      (uuid "563d27d2-eed0-450b-acf6-1e4e58dc518c"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 142.24 234.95)
+      (xy 142.24 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "df2e331c-7ae3-4684-a723-86c84ba059e6"))
+  (label "SDA"
+    (at 142.24 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "85aa56a9-6986-45b4-9fcd-9cf4063488a2"))
+  (wire
+    (pts
+      (xy 142.24 242.57)
+      (xy 142.24 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bca3b62c-9daf-4f67-8ee0-e8e3ded2b880"))
+  (label "VDD"
+    (at 142.24 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "e3465bd9-78b2-4884-9a37-6ed153a0f722"))
+  (symbol
+    (lib_id "Device:R")
+    (at 142.24 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "44cf4c46-e182-4184-bcfb-78b7afa87458")
+    (property "Reference" "R3"
+      (at 142.24 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "10k"
+      (at 142.24 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 142.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 142.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C25744"
+      (at 142.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 10k 1%"
+      (at 142.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "ca53c602-5b0b-45c6-8aab-7129f07cac5e"))
+    (pin "2"
+      (uuid "8c34d3b5-a31c-4bea-ab5c-e436ddf470c5"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 163.83 238.76)
+      (xy 161.29 238.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4f646b0b-82a5-4b86-b6f5-c4be374d23ba"))
+  (label "LED_R_K"
+    (at 161.29 238.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "1f7054a8-ec01-49b4-bbae-fc1aadb7ab7b"))
+  (wire
+    (pts
+      (xy 171.45 238.76)
+      (xy 173.99 238.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "726cb060-8056-4955-9d3d-e212d9399965"))
+  (label "VDD"
+    (at 173.99 238.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "21f918b2-ca5d-45f5-b21b-214374fcbe33"))
+  (symbol
+    (lib_id "Device:LED")
+    (at 167.64 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f6c6584c-1f5b-4a69-a404-19f71623924b")
+    (property "Reference" "D1"
+      (at 167.64 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "RED"
+      (at 167.64 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric"
+      (at 167.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 167.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C2286"
+      (at 167.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0603 red LED"
+      (at 167.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "f5028dc1-1c09-4a3d-8995-ce56350bcd41"))
+    (pin "2"
+      (uuid "e7a5f9b9-e3a6-4438-94ce-cc90c7c55900"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "D1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 193.04 234.95)
+      (xy 193.04 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e9e92341-d69e-47cd-a8a6-70f61d1d73a3"))
+  (label "LED_R"
+    (at 193.04 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "ce0e78b2-2b23-4322-a45a-ab441603ed60"))
+  (wire
+    (pts
+      (xy 193.04 242.57)
+      (xy 193.04 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "264112a9-d3bb-4e12-8bee-8aacb92e2e02"))
+  (label "LED_R_K"
+    (at 193.04 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "45e35d81-4d5f-4270-886d-d23a6fc87be9"))
+  (symbol
+    (lib_id "Device:R")
+    (at 193.04 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "752d9bda-4c3b-4b80-915f-31ec7dd7615e")
+    (property "Reference" "R4"
+      (at 193.04 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1k"
+      (at 193.04 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 193.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 193.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C11702"
+      (at 193.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1k 1%"
+      (at 193.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "ad682b79-9aa3-4925-9ba7-176faa18b907"))
+    (pin "2"
+      (uuid "5bc5aba5-bd84-4db1-8cbc-a9a5d7c8dd09"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 218.44 234.95)
+      (xy 218.44 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7bea13f2-34e4-4102-a3cc-031e4eaa990b"))
+  (label "TAMPER"
+    (at 218.44 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f38d1d7d-61ca-4c91-9614-562585926ea9"))
+  (wire
+    (pts
+      (xy 218.44 242.57)
+      (xy 218.44 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c9c8efb1-1eff-449b-931d-acf6dd63ec8b"))
+  (label "VDD"
+    (at 218.44 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "cd04136c-4708-483b-9376-a245944efdf2"))
+  (symbol
+    (lib_id "Device:R")
+    (at 218.44 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "69584a9c-3d3c-4026-a0fb-8bc830c8ed0d")
+    (property "Reference" "R8"
+      (at 218.44 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1M"
+      (at 218.44 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 218.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 218.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C26083"
+      (at 218.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1M 1% (TAMPER pull-up, DNP)"
+      (at 218.44 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "d1b62c93-a6d5-4377-876a-6097b44f123e"))
+    (pin "2"
+      (uuid "f7609d82-1264-4727-9d9b-eebf11564df3"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R8")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 243.84 234.95)
+      (xy 243.84 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5033367c-4f68-40f7-b48d-9f22fb8207a2"))
+  (label "TAMPER"
+    (at 243.84 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "9480957a-0b03-4fd6-bb8d-da315bee2875"))
+  (wire
+    (pts
+      (xy 243.84 242.57)
+      (xy 243.84 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5cb8bc68-300d-4b0f-8b0b-53b21625251f"))
+  (label "GND"
+    (at 243.84 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "c33e9bc0-9656-43d0-9d71-b07cb7fb4faa"))
+  (symbol
+    (lib_id "Device:C")
+    (at 243.84 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "e5f88bef-4c0c-4f71-a558-044da546c75b")
+    (property "Reference" "C6"
+      (at 243.84 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 243.84 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+      (at 243.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 243.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C1525"
+      (at 243.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Samsung CL05B104KO5NNNC 0402 100nF +-10% 16V X7R (TAMPER filter, DNP)"
+      (at 243.84 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "f50b8675-1022-4b36-8dc9-01656084d25e"))
+    (pin "2"
+      (uuid "88d2218e-b3e4-41b3-a714-0176380f3618"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "C6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 261.62 238.76)
+      (xy 259.08 238.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "90ae1cd0-858d-4b63-acab-ede5a9e31b60"))
+  (label "GND"
+    (at 259.08 238.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "766e63e6-4683-4fe7-a815-95e91999d3b9"))
+  (wire
+    (pts
+      (xy 276.86 237.49)
+      (xy 279.4 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "884e9909-fb6d-4b02-9e81-d2032d5ee7c0"))
+  (label "SUP_OUT"
+    (at 279.4 237.49 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "695afab2-f078-4eaf-977e-4564a51d2c7b"))
+  (wire
+    (pts
+      (xy 276.86 240.03)
+      (xy 279.4 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4e444a71-1d9c-4f95-8e14-cedcd90fa4a1"))
+  (label "VDD"
+    (at 279.4 240.03 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "6ed9a029-44ca-4f55-a182-3aa04c686e04"))
+  (symbol
+    (lib_id "cow_collar_v4:TPS3839_DBZ")
+    (at 269.24 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "a8ed6042-239c-4ae9-a7d4-0c3d1e28718d")
+    (property "Reference" "U6"
+      (at 269.24 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TPS3839K33"
+      (at 269.24 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 269.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 269.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C96333"
+      (at 269.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "TI TPS3839K33DBZR supervisor, SOT-23-3, VIT- 2.93 V nom (2.857-2.974 V); RESET active-LOW push-pull -> P34 (SAFER variant only - DNP in Cheapest)"
+      (at 269.24 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "11198d0e-b066-483d-aa68-154c4d2cdc12"))
+    (pin "2"
+      (uuid "2b0a04a4-3615-43bb-b901-c73095761f2b"))
+    (pin "3"
+      (uuid "ca0fa798-b20e-4556-bda1-09a2dee4d660"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "U6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 294.64 234.95)
+      (xy 294.64 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "43e1b822-ba84-40f8-bd32-037f2573d568"))
+  (label "VDD"
+    (at 294.64 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "3fbe8ef1-ce89-4e11-bcbb-5a09601b19e4"))
+  (wire
+    (pts
+      (xy 294.64 242.57)
+      (xy 294.64 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e36fef34-9305-4e41-a992-7c1acf623b91"))
+  (label "VBAT_ADC"
+    (at 294.64 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "73bf0b6a-f15b-4d19-9ca1-a5c304f60705"))
+  (symbol
+    (lib_id "Device:R")
+    (at 294.64 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d9048eb9-48ee-4bc8-9321-b8ac30d4b9a6")
+    (property "Reference" "R13"
+      (at 294.64 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1M"
+      (at 294.64 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 294.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 294.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C26083"
+      (at 294.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1M 1% (VBAT divider top from VDD - v4.1 moved off VBAT_RAW to kill the reed-off back-power path into P23; same part as R8)"
+      (at 294.64 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "51905a8f-97cd-4a10-9ca3-4affddf04134"))
+    (pin "2"
+      (uuid "74234b26-412f-4344-b5c1-d25175faac30"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 320.04 234.95)
+      (xy 320.04 232.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "68e02267-01f6-4179-a836-fbb1668d5d1b"))
+  (label "VBAT_ADC"
+    (at 320.04 232.41 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "1e78f88b-8c31-4e49-ad87-f7c100c7760c"))
+  (wire
+    (pts
+      (xy 320.04 242.57)
+      (xy 320.04 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "93a07889-746d-465b-9298-1b8c0f08f7dd"))
+  (label "VBAT_EN"
+    (at 320.04 245.11 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "7fd596bd-e417-411d-bfd0-f2fe4637519a"))
+  (symbol
+    (lib_id "Device:R")
+    (at 320.04 238.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1f39ed9d-b331-49ec-8f4f-988bf3ae6115")
+    (property "Reference" "R14"
+      (at 320.04 224.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1M"
+      (at 320.04 252.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 320.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 320.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "LCSC" "C26083"
+      (at 320.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "0402 1M 1% (VBAT divider bottom to VBAT_EN/P31 - drive P31 LOW to sample VBAT, high-Z idle; same part as R8/R13)"
+      (at 320.04 238.76 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "281d12c1-6e1b-43e9-8c1f-bb2cff8a3eb7"))
+    (pin "2"
+      (uuid "38db55ef-5a56-4621-a856-b292dc75959b"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "R14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 35.56 276.86)
+      (xy 33.02 276.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "708143ab-6c7d-4ab2-be14-4f3c1fe1fbda"))
+  (label "VBAT_RAW"
+    (at 33.02 276.86 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "2fb79924-ebcd-4c29-82f9-d2ad982d069e"))
+  (wire
+    (pts
+      (xy 35.56 279.4)
+      (xy 33.02 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "22f9cfc4-9052-4ad5-848c-476404167296"))
+  (label "GND"
+    (at 33.02 279.4 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ed5cfb09-77a1-4969-bd16-6be5dd1f3dbb"))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 40.64 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2cface27-ddb0-4d43-a7c1-7d47ac60a07b")
+    (property "Reference" "J1"
+      (at 40.64 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "ER14505"
+      (at 40.64 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm"
+      (at 40.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 40.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Wire pads for ER14505 wired cell (FITTED in v2)"
+      (at 40.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "60458420-4d5c-4f97-b07d-0168d39bca44"))
+    (pin "2"
+      (uuid "99840288-fcc8-45f5-9b37-9cf8cdcb2360"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "J1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 60.96 276.86)
+      (xy 58.42 276.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e55f4663-4d97-4505-b671-4c0ba9aaa3ef"))
+  (label "TAMPER"
+    (at 58.42 276.86 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "70122b7b-2714-49b1-ae7e-911a07bec377"))
+  (wire
+    (pts
+      (xy 60.96 279.4)
+      (xy 58.42 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ad5819fd-bd21-429d-8c43-d62e05233000"))
+  (label "GND"
+    (at 58.42 279.4 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "727f4514-8299-4e93-9e28-0b701dd64ac1"))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 66.04 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "da9d985d-02ab-4c99-865f-d52ae0a2dde6")
+    (property "Reference" "J2"
+      (at 66.04 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TAMPER LOOP"
+      (at 66.04 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm"
+      (at 66.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 66.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Strap tamper wire pads"
+      (at 66.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "f2658a58-b50c-4018-a14f-72ee36cc6835"))
+    (pin "2"
+      (uuid "f0004719-2941-4a64-8037-0441051b1736"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "J2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 270.51)
+      (xy 81.28 270.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "573a32a1-d5e6-4fbf-b046-3588e72d284e"))
+  (label "VDD"
+    (at 81.28 270.51 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "3cd2dc80-0b3d-4ce1-88dd-0308b045e107"))
+  (wire
+    (pts
+      (xy 83.82 273.05)
+      (xy 81.28 273.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ec58fe07-9877-48db-9707-312e023b3f77"))
+  (label "SWDIO"
+    (at 81.28 273.05 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "1266e8f7-1532-4cac-8959-fa02c137b53b"))
+  (wire
+    (pts
+      (xy 83.82 275.59)
+      (xy 81.28 275.59))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fe9b4a3d-98a1-4151-9e63-9e08c974256c"))
+  (label "SWDCLK"
+    (at 81.28 275.59 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "8b2e3807-d516-4de8-982b-c4d48fb279f1"))
+  (wire
+    (pts
+      (xy 83.82 278.13)
+      (xy 81.28 278.13))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "88a7ad1c-86a0-43e1-91cd-b176ae967683"))
+  (label "GND"
+    (at 81.28 278.13 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "da9f0e4f-bf71-4bbe-a50b-01bdc43a8023"))
+  (wire
+    (pts
+      (xy 83.82 280.67)
+      (xy 81.28 280.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0219a081-c03a-486a-acd6-881b5b586a1c"))
+  (label "UART_TX"
+    (at 81.28 280.67 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ecacdfc4-2264-4023-adb2-1b2e866b8316"))
+  (wire
+    (pts
+      (xy 83.82 283.21)
+      (xy 81.28 283.21))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e97ba883-9473-408b-abc4-9749b0286077"))
+  (label "UART_RX"
+    (at 81.28 283.21 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "28f82639-61f4-4150-b7a1-9afa21ed84a4"))
+  (symbol
+    (lib_id "cow_collar_v4:TC2030_SWD_V2")
+    (at 91.44 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "3b0b7847-9ec6-462d-9bfb-1b8e4bf532b2")
+    (property "Reference" "J3"
+      (at 91.44 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TC2030 SWD"
+      (at 91.44 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical"
+      (at 91.44 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 91.44 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "Tag-Connect TC2030-IDC-NL pads (no part; no NRST on PB-03F, pins 5-6 carry UART)"
+      (at 91.44 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "014b7248-0591-4d56-bc41-816eb1e877b0"))
+    (pin "2"
+      (uuid "2882fe98-2e75-417e-888b-519a1408c15d"))
+    (pin "3"
+      (uuid "e9761ede-a0ba-401a-93d5-85e346f375d2"))
+    (pin "4"
+      (uuid "5cf0cba9-8df2-4f49-865e-8bdb8a971117"))
+    (pin "5"
+      (uuid "deb68e4a-0c5c-4106-b679-1544af4b6fc7"))
+    (pin "6"
+      (uuid "c67642c1-1a73-4ec7-9170-8051f18ef493"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "J3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 116.84 276.86)
+      (xy 116.84 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a4360164-97ad-42e4-a15e-83029f8f0211"))
+  (label "VBAT_RAW"
+    (at 116.84 279.4 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "6d62cd7a-9b50-4067-b397-7dd472c04036"))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 116.84 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "36f0b9b5-f619-4f59-99de-a3e72b6cc487")
+    (property "Reference" "TP1"
+      (at 116.84 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "VBAT"
+      (at 116.84 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 116.84 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 116.84 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "test pad"
+      (at 116.84 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "0d8946c3-0e43-4c46-b1b0-4b8c2f51b504"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "TP1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 142.24 276.86)
+      (xy 142.24 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "515ad911-b830-4810-b437-dc7d1fa77add"))
+  (label "VDD"
+    (at 142.24 279.4 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "6b63a361-4fb2-44d1-afee-4fb71b277a05"))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 142.24 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a5e2bb9e-4267-4924-b77a-acbf9773df55")
+    (property "Reference" "TP2"
+      (at 142.24 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "VDD"
+      (at 142.24 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 142.24 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 142.24 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "test pad"
+      (at 142.24 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "4be61fa4-2f8c-4ece-b61f-82fa11f92e78"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "TP2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 167.64 276.86)
+      (xy 167.64 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c15ac11e-0556-4d81-97ca-177bf7a30ad8"))
+  (label "GND"
+    (at 167.64 279.4 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "41271240-814f-4ebe-b5a9-7739b78808e1"))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 167.64 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a34105cc-c8a5-46d6-8cb7-489b76fb0c9f")
+    (property "Reference" "TP3"
+      (at 167.64 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "GND"
+      (at 167.64 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 167.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 167.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "test pad"
+      (at 167.64 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "8142f7d6-4d60-4811-9ff8-5f4c19a5b9e6"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "TP3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 193.04 276.86)
+      (xy 193.04 279.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "323cd514-a3ea-43eb-928b-3a7e29b397b9"))
+  (label "UART_TX"
+    (at 193.04 279.4 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "65d40fa9-7d2b-452b-afaa-7c42addfa8b4"))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 193.04 276.86 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "b8e8d91c-809d-4acc-a814-9a29c6254507")
+    (property "Reference" "TP4"
+      (at 193.04 262.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "UART_TX"
+      (at 193.04 290.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+      (at 193.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 193.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "MPN" "test pad"
+      (at 193.04 276.86 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "a588f77f-a2c4-42e1-a855-4ede650d0954"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "TP4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 299.72 60.96)
+      (xy 299.72 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "df5742e7-8bb9-4cb2-ac3c-4f81182ed71d"))
+  (label "VBAT_RAW"
+    (at 299.72 63.5 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "11fa499a-85de-4548-9cd5-e8c84a3d932a"))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 299.72 60.96 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "08237723-8932-49de-9ef3-968cc0f4290b")
+    (property "Reference" "#FLG01"
+      (at 299.72 56.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG"
+      (at 299.72 64.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 299.72 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 299.72 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "678fc3e2-114f-4939-a294-b65daf54ce60"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "#FLG01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 320.04 60.96)
+      (xy 320.04 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7810b397-275a-4137-9d4a-66a12e19ce50"))
+  (label "VDD"
+    (at 320.04 63.5 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "24febcf1-4d7d-4547-af30-3ef5433920c6"))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 320.04 60.96 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "77a3b2c4-36d7-4c07-90ef-f935b96e2b89")
+    (property "Reference" "#FLG02"
+      (at 320.04 56.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG"
+      (at 320.04 64.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 320.04 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 320.04 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "cf880db1-921e-4fc3-b958-e54b7e47c98d"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "#FLG02")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 340.36 60.96)
+      (xy 340.36 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "63a73897-5298-448a-8919-4676836ca6c6"))
+  (label "GND"
+    (at 340.36 63.5 270)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "b9a67ead-63a1-463b-b94b-cecfe7a83e28"))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 340.36 60.96 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "7efb71ef-0288-486e-88fb-59025b44bc5a")
+    (property "Reference" "#FLG03"
+      (at 340.36 56.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "PWR_FLAG"
+      (at 340.36 64.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 340.36 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (property "Datasheet" ""
+      (at 340.36 60.96 0)
+      (effects hide
+        (font
+          (size 1.27 1.27))))
+    (pin "1"
+      (uuid "87b8062c-d986-4654-925a-9b1e1f58eb58"))
+    (instances
+      (project "cow_collar_v4"
+        (path "/19cb9a53-ee46-444a-9246-9290fd8ab20f"
+          (reference "#FLG03")
+          (unit 1)))))
+  (text "Smart Cow Collar v4.4 - PB-03F (PHY6252, BLE Coded PHY) + LIS2DW12TR + ER14505 wired cell, potted. Cheapest variant by default; Safer variant = populate DNP U6 (TPS3839), Q1+R1 and leave LINK1 DNP. Q2 + SW1 + R9 = power-cycle provision: hold a magnet at the marked spot -> reed closes -> Q2 gate to VBAT -> collar unpowered while held; release -> clean reboot. R9 1M draws 3.6 uA only while the magnet is held. v4.4 NEW: Q3 (2N7002) + R15 (1k) bleed VDD through /VDD_BLEED while the reed is held (sim ~46 ms to below UVLO 1.63 V); with the reed open Q3 is OFF and adds 0 uA. C8 (second 47 uF, same part as C1) on VDD: total VDD bulk 104 uF nominal. J1 = ER14505 FITTED (hand-soldered). J3/TPx = programming/test, no part. I2C BIT-BANGED on P11/P14 (no HW-I2C pair verified). LINK1 0R 0402 = copper link VBAT_SW->VDD (Cheapest); in Safer, Q1 (reverse-polarity P-FET) + R1 replace it and LINK1 stays DNP. A copper trace bridge was NOT used for LINK1: it is permanent and cannot be DNP in Safer. C7 10nF (C15195, Basic) VBAT_ADC->GND: S1 sim fix, ADC sample-cap kickback on the 500k divider; firmware waits >=45 ms after VBAT_EN (P31) LOW before sampling. P31 drives R14 only (VBAT_EN): LOW = sample VBAT, high-Z idle. WAKE: LIS2DW12 wake-up/activity interrupt -> INT1 (P7), CTRL4_INT1_PAD_CTRL 23h, WAKE_UP_THS 62.5 mg (0x02), WAKE_UP_DUR 0x01 (SLEEP_DUR 1 = 42.24 s at 12.5 Hz; SLEEP_ON=0, so the duration does nothing — v4.5 B1); 0.5 s power-up wake blank. Sample CONTINUOUSLY at 12.5 Hz: FIFO watermark on INT2 -> burst read -> classification on every 10 s window. NEVER gate FIFO reads or classification on INT1 / the sleep state. TEMP: LIS2DW12 OUT_T 0x26 (8-bit, 1 degC/LSB, 0 LSB = 25 degC), +-15 degC offset, die temperature NOT ambient - trend-only or calibrate per unit (v4.5 B8). BROWN-OUT GUARD (v4.4, Cheapest): VBAT_EN LOW -> SLEEP 45 ms (not busy-wait) -> ADC read (attenuated/AUTO range) -> high-Z. Thresholds on the resting reading (>=50 ms after TX/flash): >=3.30 V normal, flash writes allowed; <3.30 V low-battery flag, NO flash writes; <3.05 V radio off, deep sleep, re-check every 60 s, resume above 3.10 V. Flash writes only at >=3.30 V, split into <=2 ms chunks with >=50 ms sleep between chunks. Ignore VBAT samples within 50 ms after TX. Safer: also read SUP_OUT (P34); a LOW within 50 ms of TX = battery-health flag, not a reset. The PHY6252 UVLO only resets at ~1.7 V (chip spec, NOT the module datasheet) - 2.7-1.7 V is out-of-spec-but-running with no hardware protection in Cheapest. PAYLOAD: 12 bytes/min (eat/rum/rest/walk seconds, posture X/Y/Z, activity byte 7 = mean VeDBA in 4 mg steps 0-1020 mg saturating at 255, temp byte 8 = OUT_T trend-only, battery, seq 2B). Adverts every 10 s (2 s option). Single LED (D1 red, P18), blink <=2 ms. PB-03F footprint UNVERIFIED - check vs datasheet Fig.4 before ordering. Reed footprint per Littelfuse 59170 datasheet soldering footprint (pads 2.03x1.14, 16.88 outer span) - verify 1:1 before ordering. PCB FINISH: ENIG (see job note). NO piezo, NO TLV3691, NO NTC, NO green/blue LEDs, NO BMI270, NO TMP117, NO external flash, NO fuel gauge."
+    (exclude_from_sim no)
+    (at 30 40 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "2f3be12b-df16-413a-9633-525c080223c9"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

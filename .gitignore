@@ -1,0 +1,38 @@
+# Build outputs and caches
+__pycache__/
+eval_cache/
+*.o
+*.a
+# Compiled host test binaries (built in place by `make run` in firmware/host)
+firmware/host/test_app_main
+firmware/host/test_app_main_safer
+firmware/host/test_classifier
+firmware/host/test_dw12
+firmware/host/test_factory_cal
+firmware/host/test_features
+firmware/host/test_flash_store
+firmware/host/test_guard
+firmware/host/test_guard_safer
+firmware/host/test_hal
+firmware/host/test_payload
+firmware/host/test_rotation
+firmware/host/test_shift
+firmware/host/test_start_delay
+
+# Binary assets kept out of the repo
+*.pdf
+*.step
+*.stp
+*.stl
+*.glb
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.jar
+*.bin
+*.hex
+
+# Reproducible tool downloads (JDK + FreeRouting)
+tools/
+pcb/tools/

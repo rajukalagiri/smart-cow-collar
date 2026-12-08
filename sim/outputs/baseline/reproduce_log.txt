@@ -1,0 +1,58 @@
+[PASS] ADC total error with C7 (mV): got 0.94, want 0.94
+[PASS] brown-out 3.3V/300ohm/57uF Vmin (V): got 2.961, want 2.961
+[PASS] brown-out 3.0V/300ohm/57uF Vmin (V): got 2.661, want 2.66
+loading features 12.5 Hz 10 s ...
+[windows] 13282 majority windows
+[fold cow1] n_test=217 thr={'walk': 0.04, 'eat': (12.5, 0.15, 0.05), 'rum': (20.0, 0.02, 10.0), 'lie': 35.0}
+[fold cow2] n_test=332 thr={'walk': 0.05, 'eat': (12.5, 0.2, 0.05), 'rum': (15.0, 0.02, 10.0), 'lie': 35.0}
+[fold cow3] n_test=173 thr={'walk': 0.06, 'eat': (12.5, 0.2, 0.05), 'rum': (15.0, 0.02, 10.0), 'lie': 35.0}
+[fold cow4] n_test=210 thr={'walk': 0.05, 'eat': (12.5, 0.2, 0.05), 'rum': (20.0, 0.02, 10.0), 'lie': 15.0}
+[fold cow5] n_test=80 thr={'walk': 0.05, 'eat': (12.5, 0.2, 0.05), 'rum': (20.0, 0.03, 10.0), 'lie': 35.0}
+[fold cow6] n_test=135 thr={'walk': 0.05, 'eat': (12.5, 0.2, 0.05), 'rum': (20.0, 0.03, 10.0), 'lie': 35.0}
+[wrote] /home/hatch/workspace/goals/koratla-100-cow-dairy-farm-planning/files/koratla-smart-cow-collar/v4.4-sim/outputs/baseline/metrics_v43_12.5hz_10s.json
+  adults_forest: n=1147 acc=0.84 macroF1=0.811 always-rest=0.538
+    walking: pos=204 P=0.847 R=0.814 F1=0.83
+    eating: pos=105 P=0.886 R=0.667 F1=0.761
+    rumination: pos=221 P=0.799 R=0.756 F1=0.777
+    resting: pos=617 P=0.845 R=0.908 F1=0.875
+  adults_tree: n=1147 acc=0.796 macroF1=0.772 always-rest=0.538
+    walking: pos=204 P=0.819 R=0.73 F1=0.772
+    eating: pos=105 P=0.807 R=0.676 F1=0.736
+    rumination: pos=221 P=0.694 R=0.81 F1=0.747
+    resting: pos=617 P=0.83 R=0.833 F1=0.832
+  adults_thresholds: n=1147 acc=0.738 macroF1=0.559 always-rest=0.538
+    walking: pos=204 P=0.572 R=0.838 F1=0.68
+    eating: pos=105 P=0.0 R=0.0 F1=0.0
+    rumination: pos=221 P=0.697 R=0.76 F1=0.727
+    resting: pos=617 P=0.84 R=0.823 F1=0.831
+[wrote] /home/hatch/workspace/goals/koratla-100-cow-dairy-farm-planning/files/koratla-smart-cow-collar/v4.4-sim/outputs/baseline/wake_v43_12.5hz.json
+  per_axis_DUR1_primary: stationary false-wake 281/611 = 0.4599 (165.56/stationary-hour); MOV 195/195 woke, latency median 0.0 s p90 0.24 s
+  per_axis_DUR3: stationary false-wake 211/611 = 0.3453 (124.32/stationary-hour); MOV 192/195 woke, latency median 0.0 s p90 0.88 s
+  vector_magnitude_DUR1_conservative: stationary false-wake 316/611 = 0.5172 (186.19/stationary-hour); MOV 195/195 woke, latency median 0.0 s p90 0.16 s
+[PASS] classifier forest300 accuracy: got 0.84, want 0.84
+[PASS] classifier forest300 macro_f1: got 0.811, want 0.811
+[PASS] classifier forest300 walking F1: got 0.83, want 0.83
+[PASS] classifier forest300 walking recall: got 0.814, want 0.814
+[PASS] classifier forest300 eating F1: got 0.761, want 0.761
+[PASS] classifier forest300 eating recall: got 0.667, want 0.667
+[PASS] classifier forest300 rumination F1: got 0.777, want 0.777
+[PASS] classifier forest300 rumination recall: got 0.756, want 0.756
+[PASS] classifier forest300 resting F1: got 0.875, want 0.875
+[PASS] classifier forest300 resting recall: got 0.908, want 0.908
+[PASS] classifier tree6 accuracy: got 0.796, want 0.796
+[PASS] classifier tree6 macro_f1: got 0.772, want 0.772
+[PASS] classifier tree6 walking F1: got 0.772, want 0.772
+[PASS] classifier tree6 walking recall: got 0.73, want 0.73
+[PASS] classifier tree6 eating F1: got 0.736, want 0.736
+[PASS] classifier tree6 eating recall: got 0.676, want 0.676
+[PASS] classifier tree6 rumination F1: got 0.747, want 0.747
+[PASS] classifier tree6 rumination recall: got 0.81, want 0.81
+[PASS] classifier tree6 resting F1: got 0.832, want 0.832
+[PASS] classifier tree6 resting recall: got 0.833, want 0.833
+[PASS] wake MOV bouts detected: got 195, want 195
+[PASS] wake MOV bouts total: got 195, want 195
+[PASS] wake false-wake window rate: got 0.4599, want 0.4599
+[PASS] wake false wakes / stationary hour: got 165.56, want 165.56
+[PASS] wake MOV latency p90: got 0.24, want 0.24
+
+=== REPRODUCTION: 28/28 checks passed ===

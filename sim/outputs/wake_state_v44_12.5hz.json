@@ -1,0 +1,71 @@
+{
+  "version": "v4.4-wake-state",
+  "odr_hz": 12.5,
+  "sleep_dur_samples": 512,
+  "sleep_dur_s": 40.96,
+  "threshold_mg": 62.5,
+  "method": "DW12 activity/inactivity state machine on the per-axis-max dynamic series (trailing 1 s mean HP). Sleep entered after 512 consecutive below-threshold samples (40.96 s at 12.5 Hz); any above-threshold sample wakes. Starts awake.",
+  "total_hours": 15.46,
+  "total_wake_events": 147,
+  "wakes_per_hour": 9.51,
+  "awake_duty": 0.892,
+  "asleep_fraction_overall": 0.108,
+  "asleep_fraction_by_majority_label": {
+    "FES": {
+      "windows": 32,
+      "mean_asleep_frac": 0.069,
+      "windows_majority_asleep": 2,
+      "share_majority_asleep": 0.062
+    },
+    "GRZ": {
+      "windows": 73,
+      "mean_asleep_frac": 0.0,
+      "windows_majority_asleep": 0,
+      "share_majority_asleep": 0.0
+    },
+    "MOV": {
+      "windows": 204,
+      "mean_asleep_frac": 0.003,
+      "windows_majority_asleep": 0,
+      "share_majority_asleep": 0.0
+    },
+    "REL": {
+      "windows": 2,
+      "mean_asleep_frac": 0.0,
+      "windows_majority_asleep": 0,
+      "share_majority_asleep": 0.0
+    },
+    "RES": {
+      "windows": 615,
+      "mean_asleep_frac": 0.159,
+      "windows_majority_asleep": 100,
+      "share_majority_asleep": 0.163
+    },
+    "RUS": {
+      "windows": 221,
+      "mean_asleep_frac": 0.415,
+      "windows_majority_asleep": 93,
+      "share_majority_asleep": 0.421
+    },
+    "other": {
+      "windows": 2279,
+      "mean_asleep_frac": 0.026,
+      "windows_majority_asleep": 57,
+      "share_majority_asleep": 0.025
+    }
+  },
+  "rumination_windows": {
+    "total": 221,
+    "majority_asleep": 93,
+    "share_majority_asleep": 0.421
+  },
+  "rumination_bouts_ge_20s": {
+    "n": 27,
+    "mean_asleep_frac": 0.328,
+    "median_asleep_frac": 0.18,
+    "bouts_majority_asleep": 8,
+    "share_majority_asleep": 0.296,
+    "bouts_fully_asleep": 3
+  },
+  "note": "The '10 min still' bench bar (0 false wakes in 10 min stationary on a motionless pod) is NOT testable on cow data \u2014 a live cow is never motionless for 10 min. The wakes/hour and awake-duty numbers above are the field-relevant ones."
+}

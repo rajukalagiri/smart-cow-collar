@@ -1,0 +1,69 @@
+Variant,Designator,Qty,Value,Basis,USD/board @30,INR @30,INR @200
+Cheapest,C1,1,47uF,"C1/C8 47uF, live @100 30 Nov 2026",0.0419,,
+Cheapest,C8,1,47uF,"C1/C8 47uF, live @100 30 Nov 2026",0.0419,,
+Cheapest,C2,1,10uF,"C2 10uF, live @200 tier used for both qty (no @100 tier exists)",0.0085,,
+Cheapest,C3,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Cheapest,C4,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Cheapest,C5,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Cheapest,C7,1,10nF,"C7 10nF Samsung CL05B103KB5NNNC, live @100 30 Nov 2026",0.0044,,
+Cheapest,D1,1,RED,"D1 red LED, live @100 30 Nov 2026",0.0078,,
+Cheapest,Q2,1,AO3401A,"Q1/Q2 AO3401A; @30 uses $0.0653 @50+ tier (verification §4 tier conflict), @200 uses $0.0474 @100 tier",0.0653,,
+Cheapest,Q3,1,2N7002,"Q3 2N7002 (v4.4 NEW), live @50 tier used for both qty (no @100 tier; @500 is $0.0116) 30 Nov 2026",0.0153,,
+Cheapest,R2,1,10k,"R2/R3 10k, live @100 30 Nov 2026",0.0010,,
+Cheapest,R3,1,10k,"R2/R3 10k, live @100 30 Nov 2026",0.0010,,
+Cheapest,R4,1,1k,"R4/R15 1k, live @100 30 Nov 2026",0.0010,,
+Cheapest,R15,1,1k,"R4/R15 1k, live @100 30 Nov 2026",0.0010,,
+Cheapest,R9,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Cheapest,R13,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Cheapest,R14,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Cheapest,SW1,1,REED,"SW1 reed 59170, VERIFIED @30/@100",0.4179,,
+Cheapest,U1,1,PB-03F,"U1 PB-03F, VERIFIED @30/@100 30 Nov 2026",1.0641,,
+Cheapest,U2,1,LIS2DW12TR,"U2 LIS2DW12TR, VERIFIED @30/@100",0.6791,,
+Cheapest,-,,PCBA fixed (Standard: setup $25.56 + stencil $8.21 + feeder $1.53 x 13 unique; NO separate Extended fee on Standard),"EST - JLC Standard fee schedule, not re-verified today; $3.07 Extended fee is the Economic rate (verifier 30 Nov 2026)",,,
+Cheapest,-,,"ENIG surcharge (EST, brief §4: $20/order @30, $30/order @200)",ESTIMATE - confirm in the JLC quote,,89,20
+Cheapest,-,,"JLC landed per collar (parts + PCBA fixed + bare PCB $55/order + ENIG, + 43.96% duty, + DHL $35/order, FX 93.0 dated 28 Nov 2026)","duty/DHL/bare-PCB are brief figures, UNVERIFIED; ENIG is an ESTIMATE",,999,387
+Cheapest,-,,Case 2-part ASA FDM (measured 25.4 g @ Rs.7/g + 18% GST),grams MEASURED from cad/fit.json; Rs.7/g + GST is the brief rate (unverified),,210,210
+Cheapest,-,,ER14505 cell,brief §5 (unverified),,133,133
+Cheapest,-,,Strap 38 mm webbing + POM buckle,brief §5 (unverified),,102,102
+Cheapest,-,,"Lid gasket, vent, 4x M2 screws",brief §5 EST (unverified),,54,54
+Cheapest,-,,Fit cell + flash + test,brief §5 EST (unverified),,25,25
+Cheapest,LINK1,1,0R 0402 jumper (hand-fit),EST - no LCSC # verified,,1,1
+TOTAL per collar (INR) Cheapest v4.5,,,"Standard PCBA both variants; live LCSC prices 30 Nov 2026; corrected Standard fee basis ($1.53/unique, no Extended fee); ENIG EST",,1524,912
+v4.3 RESTATED per collar (INR) Cheapest,,,"Same corrected basis as v4.5 (live prices, $1.53/unique, NO ENIG, no C8/Q3/R15) - apples-to-apples baseline; v4.3-as-published was Rs.1,452/Rs.884 (Cheapest) and Rs.1,679/Rs.1,075 (Safer) on the old basis",,1420,883
+DELTA v4.5 - v4.3 restated (INR) Cheapest,,,New parts (C8+Q3+R15) + 1 feeder slot + ENIG surcharge,,+104,+29
+Safer,C1,1,47uF,"C1/C8 47uF, live @100 30 Nov 2026",0.0419,,
+Safer,C8,1,47uF,"C1/C8 47uF, live @100 30 Nov 2026",0.0419,,
+Safer,C2,1,10uF,"C2 10uF, live @200 tier used for both qty (no @100 tier exists)",0.0085,,
+Safer,C3,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Safer,C4,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Safer,C5,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Safer,C6,1,100nF,"C3-C5/C6 100nF Samsung CL05B104KO5NNNC, live @100 30 Nov 2026",0.0035,,
+Safer,C7,1,10nF,"C7 10nF Samsung CL05B103KB5NNNC, live @100 30 Nov 2026",0.0044,,
+Safer,D1,1,RED,"D1 red LED, live @100 30 Nov 2026",0.0078,,
+Safer,Q1,1,AO3401A,"Q1/Q2 AO3401A; @30 uses $0.0653 @50+ tier (verification §4 tier conflict), @200 uses $0.0474 @100 tier",0.0653,,
+Safer,Q2,1,AO3401A,"Q1/Q2 AO3401A; @30 uses $0.0653 @50+ tier (verification §4 tier conflict), @200 uses $0.0474 @100 tier",0.0653,,
+Safer,Q3,1,2N7002,"Q3 2N7002 (v4.4 NEW), live @50 tier used for both qty (no @100 tier; @500 is $0.0116) 30 Nov 2026",0.0153,,
+Safer,R1,1,100k,"R1 100k (Safer only), live @100 30 Nov 2026",0.0013,,
+Safer,R2,1,10k,"R2/R3 10k, live @100 30 Nov 2026",0.0010,,
+Safer,R3,1,10k,"R2/R3 10k, live @100 30 Nov 2026",0.0010,,
+Safer,R4,1,1k,"R4/R15 1k, live @100 30 Nov 2026",0.0010,,
+Safer,R15,1,1k,"R4/R15 1k, live @100 30 Nov 2026",0.0010,,
+Safer,R8,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Safer,R9,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Safer,R13,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Safer,R14,1,1M,"R9/R13/R14/R8 1M, live @100 30 Nov 2026",0.0011,,
+Safer,SW1,1,REED,"SW1 reed 59170, VERIFIED @30/@100",0.4179,,
+Safer,U1,1,PB-03F,"U1 PB-03F, VERIFIED @30/@100 30 Nov 2026",1.0641,,
+Safer,U2,1,LIS2DW12TR,"U2 LIS2DW12TR, VERIFIED @30/@100",0.6791,,
+Safer,U6,1,TPS3839K33,"U6 TPS3839K33 (Safer only), VERIFIED @30; @200 = live @100 tier 30 Nov 2026",0.6426,,
+Safer,-,,PCBA fixed (Standard: setup $25.56 + stencil $8.21 + feeder $1.53 x 15 unique; NO separate Extended fee on Standard),"EST - JLC Standard fee schedule, not re-verified today; $3.07 Extended fee is the Economic rate (verifier 30 Nov 2026)",,,
+Safer,-,,"ENIG surcharge (EST, brief §4: $20/order @30, $30/order @200)",ESTIMATE - confirm in the JLC quote,,89,20
+Safer,-,,"JLC landed per collar (parts + PCBA fixed + bare PCB $55/order + ENIG, + 43.96% duty, + DHL $35/order, FX 93.0 dated 28 Nov 2026)","duty/DHL/bare-PCB are brief figures, UNVERIFIED; ENIG is an ESTIMATE",,1108,475
+Safer,-,,Case 2-part ASA FDM (measured 25.4 g @ Rs.7/g + 18% GST),grams MEASURED from cad/fit.json; Rs.7/g + GST is the brief rate (unverified),,210,210
+Safer,-,,ER14505 cell,brief §5 (unverified),,219,219
+Safer,-,,Strap 38 mm webbing + POM buckle,brief §5 (unverified),,102,102
+Safer,-,,"Lid gasket, vent, 4x M2 screws",brief §5 EST (unverified),,59,59
+Safer,-,,Fit cell + flash + test,brief §5 EST (unverified),,40,40
+TOTAL per collar (INR) Safer v4.5,,,"Standard PCBA both variants; live LCSC prices 30 Nov 2026; corrected Standard fee basis ($1.53/unique, no Extended fee); ENIG EST",,1738,1105
+v4.3 RESTATED per collar (INR) Safer,,,"Same corrected basis as v4.5 (live prices, $1.53/unique, NO ENIG, no C8/Q3/R15) - apples-to-apples baseline; v4.3-as-published was Rs.1,452/Rs.884 (Cheapest) and Rs.1,679/Rs.1,075 (Safer) on the old basis",,1635,1076
+DELTA v4.5 - v4.3 restated (INR) Safer,,,New parts (C8+Q3+R15) + 1 feeder slot + ENIG surcharge,,+104,+29
